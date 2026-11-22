@@ -932,11 +932,27 @@
     "links": {}
   },
   {
-    "id": "unplugged-team",
-    "name": "UNPLUGGED",
-    "aliases": [],
-    "bio": "『UNPLUGGED PODCAST』ホスト。",
+    "id": "isaac-takeu",
+    "name": "アイザック",
+    "aliases": [
+      "Isaac Y. Takeu",
+      "アイザック・ワイ・タクー"
+    ],
+    "bio": "株式会社GOLDNRUSH 代表取締役CEO。『UNPLUGGED PODCAST』メインMC。",
     "links": {}
+  },
+  {
+    "id": "yuu-eto",
+    "name": "江藤 優",
+    "aliases": [
+      "江藤優",
+      "Yuu Eto",
+      "ユウ"
+    ],
+    "bio": "株式会社OASIZ 代表取締役CEO。『UNPLUGGED PODCAST』メインMC。",
+    "links": {
+      "x": "https://x.com/Yuu_Eto"
+    }
   },
   {
     "id": "shintaro-uchinuma",
@@ -948,11 +964,16 @@
     "links": {}
   },
   {
-    "id": "doshiroto-hotel",
-    "name": "ど素人ホテル再建計画",
-    "aliases": [],
-    "bio": "『令和の成功者図鑑 by ど素人ホテル再建計画』パーソナリティ。",
-    "links": {}
+    "id": "rikiya-kataoka",
+    "name": "片岡 力也",
+    "aliases": [
+      "片岡力也",
+      "ど素人ホテル再建計画"
+    ],
+    "bio": "株式会社再建コンサルティング代表（ど素人ホテル再建計画）。『令和の成功者図鑑 by ど素人ホテル再建計画』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/4610_hotel"
+    }
   },
   {
     "id": "sakura-inoue",
@@ -991,10 +1012,32 @@
     "links": {}
   },
   {
-    "id": "investors-sunday-host",
-    "name": "Investor's Sunday",
-    "aliases": [],
-    "bio": "interfm『Investor's Sunday』ホスト。",
+    "id": "masumi-nishida",
+    "name": "西田 真澄",
+    "aliases": [
+      "西田真澄"
+    ],
+    "bio": "ダルトン・インベストメンツ パートナー。interfm『Investor's Sunday』メインパーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "tomoko-morimoto",
+    "name": "森本 智子",
+    "aliases": [
+      "森本智子"
+    ],
+    "bio": "フリーアナウンサー（元テレビ東京アナウンサー）。interfm『Investor's Sunday』パーソナリティ（2026年10月〜）。",
+    "links": {
+      "x": "https://x.com/morimototomoko"
+    }
+  },
+  {
+    "id": "yuko-ezure",
+    "name": "江連 裕子",
+    "aliases": [
+      "江連裕子"
+    ],
+    "bio": "フリーアナウンサー・経済キャスター。interfm『Investor's Sunday』元パーソナリティ（〜2026年9月）。",
     "links": {}
   },
   {
@@ -1095,10 +1138,30 @@
     "links": {}
   },
   {
-    "id": "oshaberinarika-host",
-    "name": "おしゃべりな理科",
-    "aliases": [],
-    "bio": "『おしゃべりな理科』パーソナリティ。",
+    "id": "satomi-kizuki",
+    "name": "木月 里美",
+    "aliases": [
+      "木月里美"
+    ],
+    "bio": "武蔵野市立小学校 主任教諭。『おしゃべりな理科』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "ken-tsuji",
+    "name": "辻 健",
+    "aliases": [
+      "辻健"
+    ],
+    "bio": "筑波大学附属小学校 教諭。『おしゃべりな理科』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "yusuke-morita-rika",
+    "name": "森田 雄介",
+    "aliases": [
+      "森田雄介"
+    ],
+    "bio": "東京書籍 理科編集部。『おしゃべりな理科』パーソナリティ。",
     "links": {}
   },
   {
@@ -1120,10 +1183,21 @@
     "links": {}
   },
   {
-    "id": "winenowa-host",
-    "name": "ワインの輪",
-    "aliases": [],
-    "bio": "『ワインの輪』パーソナリティ。",
+    "id": "shinchan-winenowa",
+    "name": "SHIN-CHAN",
+    "aliases": [
+      "シンちゃん"
+    ],
+    "bio": "京都在住。ポッドキャスト『ワインの輪』パーソナリティ（飲み手代表・デザイン・録音担当）。",
+    "links": {}
+  },
+  {
+    "id": "yoshikikun-winenowa",
+    "name": "YOSHIKI-KUN",
+    "aliases": [
+      "ヨシキくん"
+    ],
+    "bio": "滋賀県大津市のナチュラルワイン専門店「Les Vins Libres」店主。ポッドキャスト『ワインの輪』パーソナリティ（ワイン解説担当）。",
     "links": {}
   },
   {
@@ -1171,11 +1245,16 @@
     "links": {}
   },
   {
-    "id": "sbcast-host",
-    "name": "SBCast.",
-    "aliases": [],
-    "bio": "まちづくりエージェント SIDE BEACH CITY.『SBCast.』ホスト。",
-    "links": {}
+    "id": "chie-takami",
+    "name": "高見 知英",
+    "aliases": [
+      "高見知英",
+      "たかみちえ"
+    ],
+    "bio": "特定非営利活動法人まちづくりエージェント SIDE BEACH CITY. 理事・フリーランスプログラマ。『SBCast.』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/chien0008"
+    }
   },
   {
     "id": "tsun-sputan",
@@ -1277,12 +1356,27 @@
     "bio": "タレント・ラジオパーソナリティ。『今村翔吾×山崎怜奈の言って聞かせて』パーソナリティ。"
   },
   {
-    "id": "listen-platform",
-    "name": "LISTEN",
+    "id": "junya-kondo",
+    "name": "近藤 淳也",
     "aliases": [
-      "リッスン"
+      "近藤淳也",
+      "jkondo"
     ],
-    "bio": "文字起こしとコミュニティ機能を備えた音声配信プラットフォーム『LISTEN』公式。"
+    "bio": "株式会社OND 代表取締役社長・株式会社はてな創業者。音声プラットフォーム「LISTEN」開発者・『LISTEN NEWS』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/jkondo"
+    }
+  },
+  {
+    "id": "nonchan-dekopon",
+    "name": "のんちゃん",
+    "aliases": [
+      "青柳 のぞみ",
+      "青柳のぞみ",
+      "Nozomi Aoyagi"
+    ],
+    "bio": "『でこぽんFM』および『LISTEN NEWS』（2026年6月〜）パーソナリティ。",
+    "links": {}
   },
   {
     "id": "taitan",
@@ -1309,21 +1403,30 @@
     "bio": "コラムニスト・ラジオパーソナリティ。『ジェーン・スー 生活は踊る』パーソナリティ。"
   },
   {
-    "id": "shibusawakun-fm",
-    "name": "しぶさわくんFM",
+    "id": "aya-shibusawakun",
+    "name": "あや",
     "aliases": [
-      "あや",
-      "りんたろう"
+      "ナビゲーター あや"
     ],
-    "bio": "東京都北区を拠点とするエンタメ情報番組『アップデート 〜しぶさわくんFM〜』。"
+    "bio": "東京都北区を拠点とするエンタメ情報番組『アップデート 〜しぶさわくんFM〜』ナビゲーター。"
   },
   {
-    "id": "japan-podcast-assoc",
-    "name": "日本ポッドキャスト協会",
+    "id": "rintaro-shibusawakun",
+    "name": "りんたろう",
     "aliases": [
-      "JPA"
+      "コメンテーター りんたろう"
     ],
-    "bio": "日本のポッドキャスト文化の発展を目的とした団体。『日本ポッドキャスト協会 ニュースレター』配信。"
+    "bio": "東京都北区を拠点とするエンタメ情報番組『アップデート 〜しぶさわくんFM〜』コメンテーター。"
+  },
+  {
+    "id": "shinichi-sato",
+    "name": "佐藤 新一",
+    "aliases": [
+      "佐藤新一",
+      "ポトフ"
+    ],
+    "bio": "日本ポッドキャスト協会（O.P.E.N.）会長・発起人、Webプロデューサー。『日本ポッドキャスト協会 ニュースレター』『…My cup of tea…』パーソナリティ。",
+    "links": {}
   },
   {
     "id": "shibucho",
@@ -1343,12 +1446,18 @@
     "bio": "一般社団法人焼き餃子協会代表理事。『聴く餃子🥟』パーソナリティ。"
   },
   {
-    "id": "hangout-genbaroku",
-    "name": "HANGOUT",
-    "aliases": [
-      "ポッドキャスト現場録"
-    ],
-    "bio": "元ラジオ局員のポッドキャストプロデューサー2人による制作ユニット。『ポッドキャスト現場録』配信。"
+    "id": "imaizumi-genbaroku",
+    "name": "イマイズミ",
+    "bio": "ポッドキャストプロデューサー、ギャラップ認定ストレングスコーチ、キャリアコンサルタント、元ラジオ局員。『ポッドキャスト現場録 〜音声コンテンツの作り方と育て方〜』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/imaizumi10123"
+    }
+  },
+  {
+    "id": "toshimitsu-genbaroku",
+    "name": "トシミツ",
+    "bio": "ポッドキャストプロデューサー、キャリアコーチ、元ラジオ局員。『ポッドキャスト現場録 〜音声コンテンツの作り方と育て方〜』パーソナリティ。",
+    "links": {}
   },
   {
     "id": "gamio-manimani",
@@ -1589,8 +1698,22 @@
     "name": "まいこう"
   },
   {
-    "id": "mazu-chanto-kiku-host",
-    "name": "『まず、ちゃんと聴く。』ラジオ"
+    "id": "masaru-sakurai",
+    "name": "櫻井 将",
+    "aliases": [
+      "櫻井将"
+    ],
+    "bio": "エール株式会社 代表取締役、書籍『まず、ちゃんと聴く。』著者。『「まず、ちゃんと聴く。」ラジオ』ホスト。",
+    "links": {}
+  },
+  {
+    "id": "yuji-yamada",
+    "name": "山田 裕嗣",
+    "aliases": [
+      "山田裕嗣"
+    ],
+    "bio": "株式会社令三社 代表取締役・エール経営チームメンバー。『「まず、ちゃんと聴く。」ラジオ』進行役。",
+    "links": {}
   },
   {
     "id": "michihiko-sakatani",
@@ -1609,11 +1732,28 @@
     "name": "佐俣 アンリ",
     "links": {
       "x": "https://x.com/Anrit"
+    },
+    "bio": "ベンチャーキャピタル「ANRI」代表パートナー。『ハートに火をつけろ by ANRI』『Changer Story』パーソナリティ。"
+  },
+  {
+    "id": "shunsuke-nakaji",
+    "name": "中路 隼輔",
+    "aliases": [
+      "中路隼輔"
+    ],
+    "bio": "ベンチャーキャピタル「ANRI」ジェネラルパートナー。『Changer Story』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/nakajish"
     }
   },
   {
-    "id": "changer-story-host",
-    "name": "Changer Story"
+    "id": "junichiro-kono",
+    "name": "河野 純一郎",
+    "aliases": [
+      "河野純一郎"
+    ],
+    "bio": "ベンチャーキャピタル「ANRI」ジェネラルパートナー。『Changer Story』パーソナリティ。",
+    "links": {}
   },
   {
     "id": "motoaki-nishiwaki",
@@ -1786,6 +1926,85 @@
     "bio": "ネットラジオ『アマゾンプロダクツ 遊びのラジオ』リーダー・パーソナリティ。",
     "links": {
       "x": "https://x.com/samejima_reiji"
+    }
+  },
+  {
+    "id": "mami-bilingual",
+    "name": "Mami",
+    "aliases": [
+      "マミ",
+      "mami"
+    ],
+    "bio": "『バイリンガルニュース (Bilingual News)』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "michael-bilingual",
+    "name": "Michael",
+    "aliases": [
+      "マイケル",
+      "michael"
+    ],
+    "bio": "『バイリンガルニュース (Bilingual News)』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "tatsuhiko-miyagawa",
+    "name": "宮川 達彦",
+    "aliases": [
+      "宮川達彦",
+      "Tatsuhiko Miyagawa",
+      "miyagawa"
+    ],
+    "bio": "ソフトウェアエンジニア。テック系ポッドキャスト『Rebuild』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/miyagawa"
+    }
+  },
+  {
+    "id": "yuka-ohishi",
+    "name": "大石 結花",
+    "aliases": [
+      "大石結花",
+      "Yuka Ohishi",
+      "yuka"
+    ],
+    "bio": "NYブルックリン在住デジタルクリエイター。『Podcast by Yuka Studio // ユカスタポッドキャスト』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/yukaohishi"
+    }
+  },
+  {
+    "id": "keita-kawachi",
+    "name": "川地 啓太",
+    "aliases": [
+      "川地啓太"
+    ],
+    "bio": "アル株式会社。ポッドキャスト『世界システムラジオ』『企業犯罪研究所』『コウ・仕事術ラジオ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/funbari_spring"
+    }
+  },
+  {
+    "id": "takumi-okajima",
+    "name": "岡島 匠",
+    "aliases": [
+      "岡島匠"
+    ],
+    "bio": "コウ株式会社 代表取締役。ポッドキャスト『コウ・仕事術ラジオ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/okjmt"
+    }
+  },
+  {
+    "id": "hidefumi-nogami",
+    "name": "野上 英文",
+    "aliases": [
+      "野上英文"
+    ],
+    "bio": "ジャーナリスト・編集者（Bloomberg 日本デジタルリード、元朝日新聞社・元NewsPicks）。『Job Session』『野上英文の「日本全国やぶから訪」』『News Connect あなたと経済をつなぐ5分間』（金曜担当）パーソナリティ。",
+    "links": {
+      "x": "https://x.com/Hi_noga3"
     }
   }
 ]

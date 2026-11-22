@@ -5,3 +5,4 @@ dist
 *.log
 .server_port
 .server_pid
+.crawl-cache/

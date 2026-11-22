@@ -254,10 +254,6 @@ export const GraphCanvas: React.FC<GraphCanvasProps> = ({
           nodePointerAreaPaint={paintNodePointerArea}
           linkCanvasObject={drawLink}
           enableNodeDrag={true}
-          onNodeDragEnd={(node) => {
-            node.fx = node.x;
-            node.fy = node.y;
-          }}
           showPointerCursor={false}
           cooldownTicks={120}
         />

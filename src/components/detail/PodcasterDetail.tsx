@@ -134,6 +134,7 @@ export const PodcasterDetail: React.FC<PodcasterDetailProps> = ({
                       spotifyUrl={show.links.spotify}
                       pocketCastsUrl={show.links.pocketCasts}
                       applePodcastsUrl={show.links.applePodcasts}
+                      podyUrl={show.links.pody}
                       xUrl={show.links.x}
                       compact
                     />
@@ -211,6 +212,7 @@ export const PodcasterDetail: React.FC<PodcasterDetailProps> = ({
                       spotifyUrl={show.links.spotify}
                       pocketCastsUrl={show.links.pocketCasts}
                       applePodcastsUrl={show.links.applePodcasts}
+                      podyUrl={show.links.pody}
                       xUrl={show.links.x}
                       compact
                     />

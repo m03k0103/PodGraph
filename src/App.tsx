@@ -6,6 +6,7 @@ import { buildGraph, getHostedPodcasters } from './lib/graphBuilder';
 import { HeaderBar } from './components/HeaderBar';
 import { GraphCanvas } from './components/GraphCanvas';
 import { DetailPopup } from './components/DetailPopup';
+import { AdminDashboard } from './components/AdminDashboard';
 import type {
   GraphLink,
   GraphMode,
@@ -34,11 +35,30 @@ const podcasters = podcastersData as Podcaster[];
 const podcasts = podcastsData as Podcast[];
 const episodes = episodesData as GuestEpisode[];
 
+function detectAdminRoute(): boolean {
+  if (typeof window === 'undefined') return false;
+  const params = new URLSearchParams(window.location.search);
+  if (params.has('admin')) return true;
+  const hash = window.location.hash.replace(/^#\/?/, '').toLowerCase();
+  return hash === 'admin' || hash.startsWith('admin?');
+}
+
 export const App: React.FC = () => {
+  const [isAdmin, setIsAdmin] = useState<boolean>(detectAdminRoute);
   const [mode, setMode] = useState<GraphMode>('podcast');
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
   const [selection, setSelection] = useState<PopupSelection | null>(null);
   const [focusTrigger, setFocusTrigger] = useState(0);
+
+  useEffect(() => {
+    const syncRoute = () => setIsAdmin(detectAdminRoute());
+    window.addEventListener('popstate', syncRoute);
+    window.addEventListener('hashchange', syncRoute);
+    return () => {
+      window.removeEventListener('popstate', syncRoute);
+      window.removeEventListener('hashchange', syncRoute);
+    };
+  }, []);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -110,6 +130,33 @@ export const App: React.FC = () => {
     setSelection((prev) => (prev?.kind === 'link' ? null : prev));
     setFocusTrigger((t) => t + 1);
   }, []);
+
+  const handleOpenInGraphFromAdmin = useCallback(
+    (target: { kind: 'podcast' | 'podcaster'; id: string }) => {
+      if (typeof window !== 'undefined') {
+        const cleanUrl = window.location.pathname;
+        window.history.pushState({}, '', cleanUrl);
+      }
+      setIsAdmin(false);
+      setMode(target.kind === 'podcast' ? 'podcast' : 'podcaster');
+      setSelection({ kind: target.kind, id: target.id });
+      setFocusTrigger((t) => t + 1);
+    },
+    []
+  );
+
+  if (isAdmin) {
+    return (
+      <AdminDashboard
+        podcasters={podcasters}
+        podcasts={podcasts}
+        episodes={episodes}
+        theme={theme}
+        onThemeChange={setTheme}
+        onOpenInGraph={handleOpenInGraphFromAdmin}
+      />
+    );
+  }
 
   return (
     <main className="relative h-screen w-screen overflow-hidden bg-[var(--bg-primary)]">

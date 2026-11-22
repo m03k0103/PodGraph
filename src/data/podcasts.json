@@ -16,7 +16,8 @@
       "spotify": "https://open.spotify.com/show/3qiAapMhh8UgWVfDWTSq2f",
       "pocketCasts": "https://pca.st/coten",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E6%AD%B4%E5%8F%B2%E3%82%92%E9%9D%A2%E7%99%BD%E3%81%8F%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%86%E3%83%B3%E3%83%A9%E3%82%B8%E3%82%AA-coten-radio/id1450522865",
-      "x": "https://x.com/CotenInc"
+      "x": "https://x.com/CotenInc",
+      "pody": "https://pody.jp/player/hh0fJGjBuDtPNVFIvZKq"
     },
     "spotifyShowId": "3qiAapMhh8UgWVfDWTSq2f",
     "lastCrawledAt": "2026-11-21"
@@ -57,15 +58,17 @@
   {
     "id": "news-connect",
     "title": "News Connect あなたと経済をつなぐ5分間",
-    "description": "音声プロデューサー野村高文がお届けする経済ニュース＆週末特別対談ポッドキャスト。",
+    "description": "音声プロデューサー野村高文やジャーナリスト野上英文（金曜担当）らがお届けする経済ニュース＆週末特別対談ポッドキャスト。",
     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/85/b4/c0/85b4c09c-4db3-707e-0a54-c95e60d3bbac/mza_7861046103707665682.jpg/600x600bb.jpg",
     "hostIds": [
-      "takahiro-nomura"
+      "takahiro-nomura",
+      "hidefumi-nogami"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/1EiRggj17tBgkoZHpv34Cn",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/news-connect-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8%E7%B5%8C%E6%B8%88%E3%82%92%E3%81%A4%E3%81%AA%E3%81%905%E5%88%86%E9%96%93-%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%8D%E3%82%AF%E3%83%88/id1608666340",
-      "pocketCasts": "https://pocketcasts.com/podcast/news-connect-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8%E7%B5%8C%E6%B8%88%E3%82%92%E3%81%A4%E3%81%AA%E3%81%905%E5%88%86%E9%96%93-%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%8D%E3%82%AF%E3%83%88/53303f60-69d8-013a-d75f-0acc26574db2"
+      "pocketCasts": "https://pocketcasts.com/podcast/news-connect-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8%E7%B5%8C%E6%B8%88%E3%82%92%E3%81%A4%E3%81%AA%E3%81%905%E5%88%86%E9%96%93-%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%8D%E3%82%AF%E3%83%88/53303f60-69d8-013a-d75f-0acc26574db2",
+      "pody": "https://pody.jp/player/KsZY9HiMTVw8HIZHLElL"
     },
     "spotifyShowId": "1EiRggj17tBgkoZHpv34Cn",
     "lastCrawledAt": "2026-11-21"
@@ -100,7 +103,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/033jcbhjRJsPGoho3ALPlm",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%9E%E3%83%80%E3%83%8A%E3%82%A4/id1896774264",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%9E%E3%83%80%E3%83%8A%E3%82%A4/b752a4d0-3adb-013f-5419-0affd890ae35"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%9E%E3%83%80%E3%83%8A%E3%82%A4/b752a4d0-3adb-013f-5419-0affd890ae35",
+      "pody": "https://pody.jp/player/gvpG0n5Ocf5fSMdl22DO"
     },
     "spotifyShowId": "033jcbhjRJsPGoho3ALPlm",
     "lastCrawledAt": "2026-11-21"
@@ -117,7 +121,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/4CcQlw0zqIRvWsO4sR2GuV",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E9%99%90%E7%95%8C%E7%AA%81%E7%A0%B4%E3%83%A9%E3%82%A4%E3%83%95%E3%83%8F%E3%83%83%E3%82%AF/id1866434136",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E9%99%90%E7%95%8C%E7%AA%81%E7%A0%B4%E3%83%A9%E3%82%A4%E3%83%95%E3%83%8F%E3%83%83%E3%82%AF/4269b2b0-cf74-013e-e9b9-0acc26574db2"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E9%99%90%E7%95%8C%E7%AA%81%E7%A0%B4%E3%83%A9%E3%82%A4%E3%83%95%E3%83%8F%E3%83%83%E3%82%AF/4269b2b0-cf74-013e-e9b9-0acc26574db2",
+      "pody": "https://pody.jp/player/ngpcDWPy6otqtyr7XYmx"
     },
     "spotifyShowId": "4CcQlw0zqIRvWsO4sR2GuV",
     "lastCrawledAt": "2026-11-21"
@@ -135,7 +140,8 @@
       "spotify": "https://open.spotify.com/show/392h0MYfvMTndEVzf2cOvC",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%8B%E3%82%89/id1526773927",
       "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%8B%E3%82%89/ce4f8cb0-c119-0138-e716-0acc26574db2",
-      "x": "https://x.com/AsahiPodcast"
+      "x": "https://x.com/AsahiPodcast",
+      "pody": "https://pody.jp/player/4UD5sHilP15gqAc0clXN"
     },
     "spotifyShowId": "392h0MYfvMTndEVzf2cOvC",
     "lastCrawledAt": "2026-11-21"
@@ -153,7 +159,8 @@
       "spotify": "https://open.spotify.com/show/5Dt1uyQaJpM6hPV8aEMP3R",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%82%92%E6%B7%B1%E3%81%8F%E9%9D%A2%E7%99%BD%E3%81%8F-%E5%A0%B1%E8%AB%87-hou-dan-%E3%83%9B%E3%82%A6%E3%83%80%E3%83%B3/id1822960480",
       "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%82%92%E6%B7%B1%E3%81%8F%E9%9D%A2%E7%99%BD%E3%81%8F%E5%A0%B1%E8%AB%87-hou-dan%E3%83%9B%E3%82%A6%E3%83%80%E3%83%B3/e2bb4c60-c679-0138-e72c-0acc26574db2",
-      "x": "https://x.com/AsahiPodcast"
+      "x": "https://x.com/AsahiPodcast",
+      "pody": "https://pody.jp/player/sDYbQUEUe07sRv1wMI9z"
     },
     "spotifyShowId": "5Dt1uyQaJpM6hPV8aEMP3R",
     "lastCrawledAt": "2026-11-21"
@@ -189,7 +196,8 @@
       "spotify": "https://open.spotify.com/show/392h0MYfvMTndEVzf2cOvC",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%89%E3%83%BC%E3%83%8A%E3%83%84-%E3%81%93%E3%81%AE%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%E3%81%AFsns%E3%81%A7%E3%81%99/id6798131655",
       "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%89%E3%83%BC%E3%83%8A%E3%83%84-%E3%81%93%E3%81%AE%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%E3%81%AFsns%E3%81%A7%E3%81%99/eac35880-7806-013f-17c3-0affc24a29f5",
-      "x": "https://x.com/AsahiPodcast"
+      "x": "https://x.com/AsahiPodcast",
+      "pody": "https://pody.jp/player/to04ABW3puiCBtAvp6Wx"
     },
     "spotifyShowId": "392h0MYfvMTndEVzf2cOvC",
     "lastCrawledAt": "2026-11-21"
@@ -222,7 +230,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/4MPPE9yNaZjgRIbGi6F5PB",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%81%91%E3%82%93%E3%81%99%E3%81%86%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AF/id6798145396",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E3%81%91%E3%82%93%E3%81%99%E3%81%86%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AF/31dd1420-7933-013f-aeb2-0e76ff9c8f21"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%81%91%E3%82%93%E3%81%99%E3%81%86%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AF/31dd1420-7933-013f-aeb2-0e76ff9c8f21",
+      "pody": "https://pody.jp/player/83HdSxedoPplx40WFgTn"
     },
     "spotifyShowId": "4MPPE9yNaZjgRIbGi6F5PB",
     "lastCrawledAt": "2026-11-21"
@@ -289,7 +298,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/5xCiKGwndGU37pIuJTXpmD",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E8%B6%85%E7%9B%B8%E5%AF%BE%E6%80%A7%E7%90%86%E8%AB%96/id1567192930",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E8%B6%85%E7%9B%B8%E5%AF%BE%E6%80%A7%E7%90%86%E8%AB%96/b283f680-84ac-0139-34d1-0acc26574db2"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E8%B6%85%E7%9B%B8%E5%AF%BE%E6%80%A7%E7%90%86%E8%AB%96/b283f680-84ac-0139-34d1-0acc26574db2",
+      "pody": "https://pody.jp/player/lc73Ew1zj19JzgiyUT74"
     },
     "spotifyShowId": "5xCiKGwndGU37pIuJTXpmD",
     "lastCrawledAt": "2026-11-21"
@@ -412,7 +422,8 @@
       "spotify": "https://open.spotify.com/show/0yhef9ORZkUZs9ZeotdCSY",
       "pocketCasts": "https://pocketcasts.com/podcast/media-talk-%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%88%E3%83%BC%E3%82%AF/e2e4c3f0-c679-0138-e72c-0acc26574db2",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/media-talk-%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%88%E3%83%BC%E3%82%AF/id1527037575",
-      "x": "https://x.com/AsahiPodcast"
+      "x": "https://x.com/AsahiPodcast",
+      "pody": "https://pody.jp/player/woMdDOpTDIxhqS4HtAsS"
     },
     "spotifyShowId": "0yhef9ORZkUZs9ZeotdCSY",
     "lastCrawledAt": "2026-11-21"
@@ -429,7 +440,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/3nBZ3AgBAfSYdHbpJflIHZ",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%82%86%E3%82%8B%E8%A8%80%E8%AA%9E%E5%AD%A6%E3%83%A9%E3%82%B8%E3%82%AA/id1550243290",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E3%82%86%E3%82%8B%E8%A8%80%E8%AA%9E%E5%AD%A6%E3%83%A9%E3%82%B8%E3%82%AA/23b9d510-45ef-0139-3366-0acc26574db2"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%82%86%E3%82%8B%E8%A8%80%E8%AA%9E%E5%AD%A6%E3%83%A9%E3%82%B8%E3%82%AA/23b9d510-45ef-0139-3366-0acc26574db2",
+      "pody": "https://pody.jp/player/cVmv7WJT2xJ8TgK11sMK"
     },
     "spotifyShowId": "3nBZ3AgBAfSYdHbpJflIHZ",
     "lastCrawledAt": "2026-11-21"
@@ -654,7 +666,8 @@
       "spotify": "https://open.spotify.com/show/2vQEUz4VUnLcl7vuqSBgJp",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/off-topic-%E3%82%AA%E3%83%95%E3%83%88%E3%83%94%E3%83%83%E3%82%AF/id1444665909",
       "pocketCasts": "https://pocketcasts.com/podcast/off-topic-%E3%82%AA%E3%83%95%E3%83%88%E3%83%94%E3%83%83%E3%82%AF/6c0db7b0-d175-0136-3249-08b04944ede4",
-      "x": "https://x.com/OffTopicJP"
+      "x": "https://x.com/OffTopicJP",
+      "pody": "https://pody.jp/player/Jt8K86u2iptgyHICMjcy"
     },
     "spotifyShowId": "2vQEUz4VUnLcl7vuqSBgJp",
     "lastCrawledAt": "2026-11-21"
@@ -739,7 +752,8 @@
       "spotify": "https://open.spotify.com/show/7xSdoDeakt5aMs7s31GVsz",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%88%E3%83%BC%E3%82%AF/id1566371326",
       "pocketCasts": "https://pocketcasts.com/podcast/%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%88%E3%83%BC%E3%82%AF/ec4b8530-836a-0139-34c7-0acc26574db2",
-      "x": "https://x.com/SciEn_TALK"
+      "x": "https://x.com/SciEn_TALK",
+      "pody": "https://pody.jp/player/EpkHTtIvZaX6FhR7k1SU"
     },
     "spotifyShowId": "7xSdoDeakt5aMs7s31GVsz",
     "lastCrawledAt": "2026-11-21"
@@ -1233,7 +1247,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/4NHxMCrCHykb1dRKeipbaY",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/podcast-lab-fukuoka/id1722041524",
-      "pocketCasts": "https://pocketcasts.com/podcast/podcast-lab-fukuoka/49152320-81b8-013c-9fb9-0acc26574db2"
+      "pocketCasts": "https://pocketcasts.com/podcast/podcast-lab-fukuoka/49152320-81b8-013c-9fb9-0acc26574db2",
+      "pody": "https://pody.jp/player/dDu4CaNxPGvqgQUCL0s4"
     },
     "spotifyShowId": "4NHxMCrCHykb1dRKeipbaY",
     "lastCrawledAt": "2026-11-21"
@@ -1281,7 +1296,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/2ZGV7xMXtw4uqts7DcZTIY",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E7%B5%84%E7%B9%94-%E3%81%84%E3%81%BE%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AB%E3%81%8D%E3%81%84%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E4%BA%BA%E4%BA%8B%E3%81%A8%E4%BA%8B%E6%A5%AD%E3%81%AE%E8%A9%B1/id1812931317",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E7%B5%84%E7%B9%94-%E3%81%84%E3%81%BE%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AB%E3%81%8D%E3%81%84%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E4%BA%BA%E4%BA%8B%E3%81%A8%E4%BA%8B%E6%A5%AD%E3%81%AE%E8%A9%B1/07b3af70-1127-013e-0d68-0269e71698d3"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E7%B5%84%E7%B9%94-%E3%81%84%E3%81%BE%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AB%E3%81%8D%E3%81%84%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E4%BA%BA%E4%BA%8B%E3%81%A8%E4%BA%8B%E6%A5%AD%E3%81%AE%E8%A9%B1/07b3af70-1127-013e-0d68-0269e71698d3",
+      "pody": "https://pody.jp/player/Tdpe1ZR8kLoHwpF9J0hs"
     },
     "spotifyShowId": "2ZGV7xMXtw4uqts7DcZTIY",
     "lastCrawledAt": "2026-11-21"
@@ -1342,12 +1358,14 @@
     "description": "普段は聞けない本音・裏話・戦略を、クリエイターと起業家のリアルな視点で共有する\"オフレコ級\"ポッドキャスト Supported by 株式会社OASIZ (https://oasiz.org/) Produced by 株式会社GOLDNRUSH (https://goldnrushpodcast.com/?utm_source=spotify&utm_medium=podcast&utm_campaign=unplugged&utm_content=show_notes)",
     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d4/e5/01/d4e501d6-ec59-2b61-2e4d-361e667f2434/mza_187260696485146601.jpg/600x600bb.jpg",
     "hostIds": [
-      "unplugged-team"
+      "isaac-takeu",
+      "yuu-eto"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/0dYobMEIuT3jGi1nEiR6eY",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/unplugged-podcast/id1831964771",
-      "pocketCasts": "https://pocketcasts.com/podcast/unplugged-podcast/e5cfa240-de05-013e-92af-02e6863e06c5"
+      "pocketCasts": "https://pocketcasts.com/podcast/unplugged-podcast/e5cfa240-de05-013e-92af-02e6863e06c5",
+      "pody": "https://pody.jp/player/TykBQi3TKTVimUQjqlG6"
     },
     "spotifyShowId": "0dYobMEIuT3jGi1nEiR6eY",
     "lastCrawledAt": "2026-11-21"
@@ -1374,7 +1392,7 @@
     "description": "SNSで2度大きく人生を変えてきたど素人ホテル再建計画が、令和の最近の方法で生まれた成功者達を取材するポッドキャストチャンネルです。 取材して欲しい人募集中。 バズ塾はこちら https://sb.buzzjuku.jp/page/43mLnj6G3AJN?rid=C0Oen7YxOs1p 今から無名がバズる16の裏技はこちら https://brain-market.com/u/4610_hotel/a/b2UTMxMjMgoTZsNWa0JXY ど素人ホテル再建計画の公式LINEはこちら https://x.g",
     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8a/2f/5e/8a2f5e71-3d4e-c966-4b67-f495230b51b2/mza_13737174465483909654.jpg/600x600bb.jpg",
     "hostIds": [
-      "doshiroto-hotel"
+      "rikiya-kataoka"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/6M7uQVdu51iJLsWaIE2NLv",
@@ -1429,7 +1447,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/3DoZvWd9nPLz4JpkTHTweF",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E8%81%9E%E3%81%8F%E5%81%A5%E5%BA%B7%E7%BF%92%E6%85%A3-hana%E5%8D%9A%E5%A3%AB%E3%81%AE%E4%BD%93%E8%AA%BF%E6%9C%80%E9%AB%98%E3%83%A9%E3%82%B8%E3%82%AA/id1822776290",
-      "pocketCasts": "https://pocketcasts.com/podcast/hana/a841b1f0-34a1-013e-1090-02f42a2a5c5f"
+      "pocketCasts": "https://pocketcasts.com/podcast/hana/a841b1f0-34a1-013e-1090-02f42a2a5c5f",
+      "pody": "https://pody.jp/player/QAvDmAEzTbgd30ijloHf"
     },
     "spotifyShowId": "3DoZvWd9nPLz4JpkTHTweF",
     "lastCrawledAt": "2026-11-21"
@@ -1457,7 +1476,8 @@
     "description": "“ゆったりとした日曜日の朝、あなたも奥深い投資や経営の世界をのぞいてみませんか？” 普段あまり表に出ることの少ない第一線で活躍する投資家や経営者をゲストにお呼びして、投資にまつわる専門的な内容から会社経営におけるノウハウ、日本市場の課題、注目の経済ニュースまで深堀り！ 他では聞けない切れ味鋭い経済トークをお送りします。 投資家（アクティビスト）は、投資先の企業と“対話“することにより企業価値（株価）を高める”エンゲージメント“を行います。 その企業のサービスやノウハウ、雇用など様々なものを守りながら、同時に日本市場",
     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/23/bd/0f/23bd0f1a-f206-9da5-b6b6-40b7e167f694/mza_7108157909085151836.jpg/600x600bb.jpg",
     "hostIds": [
-      "investors-sunday-host"
+      "masumi-nishida",
+      "tomoko-morimoto"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/4N4pLLoSIilvxz9mvXc9eL",
@@ -1465,7 +1485,10 @@
       "pocketCasts": "https://pocketcasts.com/podcast/investors-sunday/76efe480-e786-013c-3063-0affccc8fded"
     },
     "spotifyShowId": "4N4pLLoSIilvxz9mvXc9eL",
-    "lastCrawledAt": "2026-11-21"
+    "lastCrawledAt": "2026-11-21",
+    "formerHostIds": [
+      "yuko-ezure"
+    ]
   },
   {
     "id": "yuru-minzokugaku",
@@ -1514,7 +1537,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/61m7tqIjbpGh1U3DlOKEoh",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%82%B3%E3%82%A8%E3%83%86%E3%82%A4%E3%82%AF-koetake/id1847355496",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E3%82%B3%E3%82%A8%E3%83%86%E3%82%A4%E3%82%AF-koetake/b4eae760-c124-013e-2a9f-0affd60165f9"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%82%B3%E3%82%A8%E3%83%86%E3%82%A4%E3%82%AF-koetake/b4eae760-c124-013e-2a9f-0affd60165f9",
+      "pody": "https://pody.jp/player/vQQ4DOuriSt0lutPXUBK"
     },
     "spotifyShowId": "61m7tqIjbpGh1U3DlOKEoh",
     "lastCrawledAt": "2026-11-21"
@@ -1531,7 +1555,8 @@
       "spotify": "https://open.spotify.com/show/7nROQSuectsjVBL7ION8aa",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%8A%E3%82%A4%E3%83%88%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3-%E7%A7%BB%E4%BD%8F%E3%81%A8%E9%96%A2%E4%BF%82%E4%BA%BA%E5%8F%A3%E3%82%92%E6%A5%BD%E3%81%97%E3%81%8F%E8%A9%B1%E3%81%99/id1715309728",
       "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%8A%E3%82%A4%E3%83%88%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3-%E7%A7%BB%E4%BD%8F%E3%81%A8%E9%96%A2%E4%BF%82%E4%BA%BA%E5%8F%A3%E3%82%92%E6%A5%BD%E3%81%97%E3%81%8F%E8%A9%B1%E3%81%99/3f2f3b50-18b2-013d-622a-0e67d9781183",
-      "x": "https://x.com/lnnradio"
+      "x": "https://x.com/lnnradio",
+      "pody": "https://pody.jp/player/ITun75zjKgTz4xKOyATH"
     },
     "spotifyShowId": "7nROQSuectsjVBL7ION8aa",
     "lastCrawledAt": "2026-11-16"
@@ -1613,7 +1638,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/5rhdqKYQFPqAj6NszKc4De",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%82%A2%E3%83%86%E3%82%AF%E3%82%B7%E3%81%AE%E5%B1%8D%E3%82%92%E8%B6%8A%E3%81%88%E3%81%A6%E3%81%A3%E3%81%A6/id1749277250",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E3%82%A2%E3%83%86%E3%82%AF%E3%82%B7%E3%81%AE%E5%B1%8D%E3%82%92%E8%B6%8A%E3%81%88%E3%81%A6%E3%81%A3%E3%81%A6/9df1fca0-05fc-013d-e813-02cacb2c6223"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%82%A2%E3%83%86%E3%82%AF%E3%82%B7%E3%81%AE%E5%B1%8D%E3%82%92%E8%B6%8A%E3%81%88%E3%81%A6%E3%81%A3%E3%81%A6/9df1fca0-05fc-013d-e813-02cacb2c6223",
+      "pody": "https://pody.jp/player/7oJwza6G2pfEmq7Yz66c"
     },
     "spotifyShowId": "5rhdqKYQFPqAj6NszKc4De",
     "lastCrawledAt": "2026-11-21"
@@ -1624,7 +1650,9 @@
     "description": "小学校の先生と教科書編集者が、理科の授業や教科書についておしゃべりする番組です。 授業にまつわる雑談や体験談を中心に、わかりみが深い「教員あるある」から教科書制作の裏話まで、思いつくままゆるふわに語っていきます。次の授業がもっと楽しみになる。そんな時間をお届けします。 - ★パーソナリティー 木月里美（武蔵野市立小学校 主任教諭） 辻 健 （筑波大学附属小学校 教諭） 森田雄介（東京書籍 理科編集部） - ★お便りもお待ちしております！",
     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40596340/40596340-1711699113397-c11efc0825e5c.jpg",
     "hostIds": [
-      "oshaberinarika-host"
+      "satomi-kizuki",
+      "ken-tsuji",
+      "yusuke-morita-rika"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/6FiSfMWUcSONwIZDHcRoAq",
@@ -1645,7 +1673,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/4YLUGddgxbE2ipMBHFYIIX",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E6%8A%80%E8%A1%93%E8%80%85%E3%81%8B%E3%81%AD%E3%81%BE%E3%82%8B%E3%81%AE-%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%E3%83%A9%E3%82%A4%E3%83%95/id1789911793",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E6%8A%80%E8%A1%93%E8%80%85%E3%81%8B%E3%81%AD%E3%81%BE%E3%82%8B%E3%81%AE%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%E3%83%A9%E3%82%A4%E3%83%95/019d6690-017d-013e-abf3-0affd8d03709"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E6%8A%80%E8%A1%93%E8%80%85%E3%81%8B%E3%81%AD%E3%81%BE%E3%82%8B%E3%81%AE%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%E3%83%A9%E3%82%A4%E3%83%95/019d6690-017d-013e-abf3-0affd8d03709",
+      "pody": "https://pody.jp/player/eTKTasi17nIbgM6eV6Rl"
     },
     "spotifyShowId": "4YLUGddgxbE2ipMBHFYIIX",
     "lastCrawledAt": "2026-11-16"
@@ -1672,7 +1701,8 @@
     "description": "ワインのお話をお送りするポッドキャストの番組「ワインの輪」です。 ワインが大好きな幼馴染の二人がお送りするワインのラジオで、毎回1本のワインを紹介するコーナーや音で料理を楽しむコーナー、皆様からのお便り紹介、ワインの話と雑談をお送りしております。 新月と満月の日、たまにハーフムーンの日に配信しております。 ほろ酔いトークをゆるくお楽しみください。 instagram : https://www.instagram.com/winenow",
     "imageUrl": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/16100919/16100919-1664805257088-4e76e454098.jpg",
     "hostIds": [
-      "winenowa-host"
+      "shinchan-winenowa",
+      "yoshikikun-winenowa"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/03gp141KFp7bWGEUkf4E7P",
@@ -1755,12 +1785,13 @@
     "description": "地域団体の活動を紹介するポッドキャスト番組でした。最新の活動はまちのえんがわキャスト で放送しています。 https://listen.style/p/neighborhoodengawa",
     "imageUrl": "https://sbc.yokohama/cms/wp-content/uploads/powerpress/cover.png",
     "hostIds": [
-      "sbcast-host"
+      "chie-takami"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/5hpAb8Ufn0fQWlbkpuhvhr",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/sbcast/id664373593",
-      "pocketCasts": "https://pocketcasts.com/podcast/sbcast/90268790-1453-0131-6bed-723c91aeae46"
+      "pocketCasts": "https://pocketcasts.com/podcast/sbcast/90268790-1453-0131-6bed-723c91aeae46",
+      "x": "https://x.com/sidebeachcity"
     },
     "spotifyShowId": "5hpAb8Ufn0fQWlbkpuhvhr",
     "lastCrawledAt": "2026-11-16"
@@ -1962,7 +1993,8 @@
     "description": "LISTENは、AI文字起こしとコミュニティで、ポッドキャストを「聴く・配信する・つながる」ためのプラットフォームです。 公式番組「LISTEN NEWS」では、開発の裏話や近況も交えつつ、最新情報をお届けします。 LISTENはこちら→ https://listen.style/",
     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/7e/a6/f1/7ea6f124-5626-9e97-7f2f-018c91060d18/mza_1564318399675568658.png/600x600bb.jpg",
     "hostIds": [
-      "listen-platform"
+      "junya-kondo",
+      "nonchan-dekopon"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/4cEcRkdVe0BvkxscNjWKhD",
@@ -2001,7 +2033,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/033YQkxfvXFRRbPiBWOWmc",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/side-quest/id6796589319",
-      "pocketCasts": "https://pocketcasts.com/podcast/side-quest/f0767d60-72f6-013f-aec8-0affe66a1943"
+      "pocketCasts": "https://pocketcasts.com/podcast/side-quest/f0767d60-72f6-013f-aec8-0affe66a1943",
+      "pody": "https://pody.jp/player/k73cyqsqjne5Xb0bWCd2"
     },
     "spotifyShowId": "033YQkxfvXFRRbPiBWOWmc",
     "lastCrawledAt": "2026-11-21"
@@ -2028,7 +2061,8 @@
     "description": "東京都北区を拠点とするエンタメ情報番組。 ナビゲーターのあやとコメンテーターのりんたろうが地域のホットな情報をお届けします。 [コーナー] ・「地域のホットワード」 地域の魅力を様々な角度で掘り下げ ・「今週の地域グルメ」 地域のおすすめテイクアウトグルメを紹介 ・「Pick update!!」 北区の地域情報や地域の人、気になるトピックを一つ紹介 ・「ざっくり天気予報！」 東京都北区の２週間のお",
     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/a3/2a/85/a32a8571-ae51-c1c0-fb61-0fb600b4148e/mza_8784993955637921643.jpg/600x600bb.jpg",
     "hostIds": [
-      "shibusawakun-fm"
+      "aya-shibusawakun",
+      "rintaro-shibusawakun"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/1RqZ3T4so5JGRTGURCzBiJ",
@@ -2045,7 +2079,7 @@
     "description": "日本ポッドキャスト協会のニュースレター音声版です。 https://listen.style/p/podcastingjp?4IcODUdS podcasting.substack.com",
     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/1d/1f/86/1d1f866d-b0f6-4f4b-9aed-71ce82eeb08d/mza_10610719524779991718.jpg/600x600bb.jpg",
     "hostIds": [
-      "japan-podcast-assoc"
+      "shinichi-sato"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/1VjVCCBfIhPbKK1RWIgKjO",
@@ -2067,7 +2101,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/2mSgpHJqUKZzS27eJBVfCA",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8Ano%E3%83%A9%E3%82%B8%E3%82%AA-%E3%81%97%E3%81%B6%E3%81%A1%E3%82%87%E3%83%BC%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E6%89%80/id1646913578",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8Ano%E3%83%A9%E3%82%B8%E3%82%AA-%E3%81%97%E3%81%B6%E3%81%A1%E3%82%87%E3%83%BC%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E6%89%80/18f14db0-f30e-013b-f51f-0acc26574db2"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8Ano%E3%83%A9%E3%82%B8%E3%82%AA-%E3%81%97%E3%81%B6%E3%81%A1%E3%82%87%E3%83%BC%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E6%89%80/18f14db0-f30e-013b-f51f-0acc26574db2",
+      "pody": "https://pody.jp/player/x2mN9ZirWgs2MXqMVUmm"
     },
     "spotifyShowId": "2mSgpHJqUKZzS27eJBVfCA",
     "lastCrawledAt": "2026-11-21"
@@ -2083,7 +2118,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/5UinPzH21AWnJUXKMcRivC",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E8%81%B4%E3%81%8F%E9%A4%83%E5%AD%90/id1659340873",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E8%81%B4%E3%81%8F%E9%A4%83%E5%AD%90/c72f9d20-fc84-013c-5d67-0acc26574db2"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E8%81%B4%E3%81%8F%E9%A4%83%E5%AD%90/c72f9d20-fc84-013c-5d67-0acc26574db2",
+      "pody": "https://pody.jp/player/SqLhXKy51ilSORtQv6MB"
     },
     "spotifyShowId": "5UinPzH21AWnJUXKMcRivC",
     "lastCrawledAt": "2026-11-16"
@@ -2094,12 +2130,14 @@
     "description": "元ラジオ局員のポッドキャストプロデューサー2人が、制作現場の知見と、自分たちの番組を育てる実験過程を公開する番組です。 ポッドキャストの作り方・届け方・育て方を現場目線で考えます。 二人はともにキャリア支援の仕事にも携わっており、キャリアについてもときどき触れていきます。 「ポッドキャストを盛り上げてラジオに恩返し」が2人の想いです。 ◆メッセージフォーム(ご投稿何卒よろしくお願いします…！) h",
     "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/1e/b1/e01eb1b4-827d-44bf-17dc-8c0230b74c18/mza_17203427166216198903.jpg/600x600bb.jpg",
     "hostIds": [
-      "hangout-genbaroku"
+      "imaizumi-genbaroku",
+      "toshimitsu-genbaroku"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/0XeeOUcNeAFXmUF3IXbksT",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%E7%8F%BE%E5%A0%B4%E9%8C%B2-%E9%9F%B3%E5%A3%B0%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%81%A8%E8%82%B2%E3%81%A6%E6%96%B9/id1891348016",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%E7%8F%BE%E5%A0%B4%E9%8C%B2-%E9%9F%B3%E5%A3%B0%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%81%A8%E8%82%B2%E3%81%A6%E6%96%B9/b8f5e080-1a4a-013f-8f7c-0affcf9e76dd"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%E7%8F%BE%E5%A0%B4%E9%8C%B2-%E9%9F%B3%E5%A3%B0%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%81%A8%E8%82%B2%E3%81%A6%E6%96%B9/b8f5e080-1a4a-013f-8f7c-0affcf9e76dd",
+      "pody": "https://pody.jp/player/44TG8bbC6VCGJoL1iNJ8"
     },
     "spotifyShowId": "0XeeOUcNeAFXmUF3IXbksT",
     "lastCrawledAt": "2026-11-16"
@@ -2133,7 +2171,8 @@
       "spotify": "https://open.spotify.com/show/4EhlxWK1qVs1SsWFjO05JE",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E5%A5%BD%E3%81%8D%E8%B6%A3%E5%91%B3%E7%99%BA%E8%A6%8B-%E3%81%BE%E3%81%AB%E3%81%BE%E3%81%AB%E3%83%A9%E3%82%B8%E3%82%AA/id1798020567",
       "pocketCasts": "https://pocketcasts.com/podcast/%E5%A5%BD%E3%81%8D%E8%B6%A3%E5%91%B3%E7%99%BA%E8%A6%8B%E3%81%BE%E3%81%AB%E3%81%BE%E3%81%AB%E3%83%A9%E3%82%B8%E3%82%AA/bcd94b70-a7d0-013e-bb78-0acc26574db2",
-      "x": "https://x.com/mani2radio"
+      "x": "https://x.com/mani2radio",
+      "pody": "https://pody.jp/player/kwaiCo8Q3U35OUQLMNIr"
     },
     "spotifyShowId": "4EhlxWK1qVs1SsWFjO05JE",
     "lastCrawledAt": "2026-11-16"
@@ -2181,7 +2220,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/1jqqag2PGUtWIHgQ2AU9zg",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%E8%B5%B7%E6%A5%AD%E3%83%A9%E3%82%B8%E3%82%AA/id1716743074",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%E8%B5%B7%E6%A5%AD%E3%83%A9%E3%82%B8%E3%82%AA/6f0f1ed0-6b01-013c-9f51-0acc26574db2"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%E8%B5%B7%E6%A5%AD%E3%83%A9%E3%82%B8%E3%82%AA/6f0f1ed0-6b01-013c-9f51-0acc26574db2",
+      "pody": "https://pody.jp/player/c7vBpvrP7tak8MUvkveF"
     },
     "spotifyShowId": "1jqqag2PGUtWIHgQ2AU9zg",
     "lastCrawledAt": "2026-11-21"
@@ -2214,7 +2254,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/2thIuyUXldHzxGY6NZE4AH",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E7%AE%95%E8%BC%AA-%E3%81%91%E3%82%93%E3%81%99%E3%81%86%E3%81%AE%E3%81%94%E7%A5%9E%E8%A8%97%E3%83%A9%E3%82%B8%E3%82%AA/id1799977292",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E7%AE%95%E8%BC%AA%E3%81%91%E3%82%93%E3%81%99%E3%81%86%E3%81%AE%E3%81%94%E7%A5%9E%E8%A8%97%E3%83%A9%E3%82%B8%E3%82%AA/790c5340-051e-013e-3179-0affd846786d"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E7%AE%95%E8%BC%AA%E3%81%91%E3%82%93%E3%81%99%E3%81%86%E3%81%AE%E3%81%94%E7%A5%9E%E8%A8%97%E3%83%A9%E3%82%B8%E3%82%AA/790c5340-051e-013e-3179-0affd846786d",
+      "pody": "https://pody.jp/player/5Ue9qIQNFlBfdEQveFC5"
     },
     "spotifyShowId": "2thIuyUXldHzxGY6NZE4AH",
     "lastCrawledAt": "2026-11-21"
@@ -2317,7 +2358,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/6h0rcXpsJiw6C3xWJIheFT",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E5%B7%9D%E9%82%8A%E3%81%AE%E4%BC%9A%E9%A3%9F-%E4%BA%BA%E7%94%9F%E6%9C%80%E9%AB%98%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC/id1780453983",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E5%B7%9D%E9%82%8A%E3%81%AE%E4%BC%9A%E9%A3%9F%E4%BA%BA%E7%94%9F%E6%9C%80%E9%AB%98%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC/47192950-9b04-013d-1a38-0acc26574db2"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E5%B7%9D%E9%82%8A%E3%81%AE%E4%BC%9A%E9%A3%9F%E4%BA%BA%E7%94%9F%E6%9C%80%E9%AB%98%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC/47192950-9b04-013d-1a38-0acc26574db2",
+      "pody": "https://pody.jp/player/CNEtBHJorHstHkUWzwKC"
     },
     "spotifyShowId": "6h0rcXpsJiw6C3xWJIheFT",
     "lastCrawledAt": "2026-11-21"
@@ -2352,7 +2394,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/2wLsug60xjyDNUKr0WI9Mg",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E5%8E%9A%E5%88%A9%E5%B0%91%E5%A3%B2%E3%83%A9%E3%82%B8%E3%82%AA/id1766667429",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E5%8E%9A%E5%88%A9%E5%B0%91%E5%A3%B2%E3%83%A9%E3%82%B8%E3%82%AA/60d06f50-616e-013d-1284-0e3599e31a25"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E5%8E%9A%E5%88%A9%E5%B0%91%E5%A3%B2%E3%83%A9%E3%82%B8%E3%82%AA/60d06f50-616e-013d-1284-0e3599e31a25",
+      "pody": "https://pody.jp/player/jRaquaTXWDJprz3uK2Tt"
     },
     "spotifyShowId": "2wLsug60xjyDNUKr0WI9Mg",
     "lastCrawledAt": "2026-11-21"
@@ -2403,7 +2446,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/2yRHRFRx2EAm8ea7Ki094y",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E6%B7%B1%E5%A4%9C1%E6%99%82%E3%81%AE%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%A9%E3%82%B8%E3%82%AA-%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%89%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3/id1589378994",
-      "pocketCasts": "https://pocketcasts.com/podcast/%E6%B7%B1%E5%A4%9C1%E6%99%82%E3%81%AE%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%A9%E3%82%B8%E3%82%AA%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%89%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3/d4b11da0-3213-013a-d638-0acc26574db2"
+      "pocketCasts": "https://pocketcasts.com/podcast/%E6%B7%B1%E5%A4%9C1%E6%99%82%E3%81%AE%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%A9%E3%82%B8%E3%82%AA%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%89%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3/d4b11da0-3213-013a-d638-0acc26574db2",
+      "pody": "https://pody.jp/player/CmLHf627AvZ9XfY9CSS4"
     },
     "spotifyShowId": "2yRHRFRx2EAm8ea7Ki094y",
     "lastCrawledAt": "2026-11-16"
@@ -2455,7 +2499,8 @@
       "spotify": "https://open.spotify.com/show/3sPGEXpPpLhl79fYfr0mbk",
       "pocketCasts": "https://pocketcasts.com/podcast/%E7%A7%81%E3%82%88%E3%82%8A%E5%85%88%E3%81%AB%E4%B8%81%E5%AF%A7%E3%81%AB%E6%9A%AE%E3%82%89%E3%81%99%E3%81%AA/f0578000-cc95-013c-b003-0e4cbdc68eeb",
       "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E7%A7%81%E3%82%88%E3%82%8A%E5%85%88%E3%81%AB%E4%B8%81%E5%AF%A7%E3%81%AB%E6%9A%AE%E3%82%89%E3%81%99%E3%81%AA/id1726626112",
-      "x": "https://x.com/yori_suna"
+      "x": "https://x.com/yori_suna",
+      "pody": "https://pody.jp/player/JuAvQ7R9GHa1BdD1hSEu"
     },
     "spotifyShowId": "3sPGEXpPpLhl79fYfr0mbk",
     "lastCrawledAt": "2026-11-21"
@@ -2530,7 +2575,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/76YLu4NfmscBT9X0FGLfEG",
       "pocketCasts": "https://pocketcasts.com/podcast/%E3%81%97%E3%82%83%E3%81%B9%E3%82%8A%E8%B6%B3%E3%82%8A%E3%81%AA%E3%81%84%E9%83%A8-30%E4%BB%A3%E4%BC%9A%E7%A4%BE%E5%93%A1%E3%81%AE%E3%82%86%E3%82%8B%E9%9B%91%E8%AB%87%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/a241a760-fb21-013c-5d66-0acc26574db2",
-      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%81%97%E3%82%83%E3%81%B9%E3%82%8A%E8%B6%B3%E3%82%8A%E3%81%AA%E3%81%84%E9%83%A8-30%E4%BB%A3%E4%BC%9A%E7%A4%BE%E5%93%A1%E3%81%AE%E3%82%86%E3%82%8B%E9%9B%91%E8%AB%87%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/id1663739416"
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%81%97%E3%82%83%E3%81%B9%E3%82%8A%E8%B6%B3%E3%82%8A%E3%81%AA%E3%81%84%E9%83%A8-30%E4%BB%A3%E4%BC%9A%E7%A4%BE%E5%93%A1%E3%81%AE%E3%82%86%E3%82%8B%E9%9B%91%E8%AB%87%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/id1663739416",
+      "pody": "https://pody.jp/player/hnnCUNvcAUy5gzkHGOgz"
     },
     "spotifyShowId": "76YLu4NfmscBT9X0FGLfEG",
     "lastCrawledAt": "2026-11-21"
@@ -2556,7 +2602,8 @@
     "title": "『まず、ちゃんと聴く。』ラジオ",
     "imageUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fc05f2c25e4c056abac9a39d8",
     "hostIds": [
-      "mazu-chanto-kiku-host"
+      "masaru-sakurai",
+      "yuji-yamada"
     ],
     "links": {
       "spotify": "https://open.spotify.com/show/4itGsG9eYVn8KOA5jDDblV"
@@ -2589,7 +2636,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/5H8HgtDraCuBNnRsy6cuXD",
       "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%8F%E3%83%BC%E3%83%88%E3%81%AB%E7%81%AB%E3%82%92%E3%81%A4%E3%81%91%E3%82%8D-by-anri/30b6f040-d84d-013c-5cfe-0acc26574db2",
-      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%8F%E3%83%BC%E3%83%88%E3%81%AB%E7%81%AB%E3%82%92%E3%81%A4%E3%81%91%E3%82%8D-by-anri/id1735694908"
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%8F%E3%83%BC%E3%83%88%E3%81%AB%E7%81%AB%E3%82%92%E3%81%A4%E3%81%91%E3%82%8D-by-anri/id1735694908",
+      "pody": "https://pody.jp/player/styXxEplw4umzcoLwTTP"
     },
     "spotifyShowId": "5H8HgtDraCuBNnRsy6cuXD",
     "lastCrawledAt": "2026-11-20"
@@ -2599,10 +2647,13 @@
     "title": "Changer Story",
     "imageUrl": "https://image-cdn-ak.spotifycdn.com/image/ab6772ab000015be255f1e7b6b8d0ef00eb4c23a",
     "hostIds": [
-      "changer-story-host"
+      "anri-samata",
+      "shunsuke-nakaji",
+      "junichiro-kono"
     ],
     "links": {
-      "spotify": "https://open.spotify.com/show/033EQ28obKWrAZIQYZvjLc"
+      "spotify": "https://open.spotify.com/show/033EQ28obKWrAZIQYZvjLc",
+      "pody": "https://pody.jp/player/zzeKnUtW0Uk4Dy4BaTn3"
     },
     "spotifyShowId": "033EQ28obKWrAZIQYZvjLc",
     "lastCrawledAt": "2026-11-21"
@@ -2730,7 +2781,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/1YCiEvTOBfR00MX5EMdlAm",
       "pocketCasts": "https://pocketcasts.com/podcast/the-solutions/5ae2a900-de10-013e-db1d-0affda67fe45",
-      "applePodcasts": "https://podcasts.apple.com/jp/podcast/the-solutions/id1868937583"
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/the-solutions/id1868937583",
+      "pody": "https://pody.jp/player/IYyZ3oo32EztDR6WbOCS"
     },
     "spotifyShowId": "1YCiEvTOBfR00MX5EMdlAm",
     "lastCrawledAt": "2026-11-21"
@@ -2778,7 +2830,8 @@
     "links": {
       "spotify": "https://open.spotify.com/show/0KBioNtBLoEXKFHod5JMTk",
       "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%90%E3%83%96%E3%83%AB%E6%B0%B7%E6%B2%B3%E6%9C%9F%E3%83%A9%E3%82%B8%E3%82%AA%E3%83%8E%E3%82%AE%E3%83%84-r/43f68000-6c02-0132-daf8-5f4c86fd3263",
-      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%90%E3%83%96%E3%83%AB%E6%B0%B7%E6%B2%B3%E6%9C%9F%E3%83%A9%E3%82%B8%E3%82%AA-%E3%83%8E%E3%82%AE%E3%83%84-r/id633488255"
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%90%E3%83%96%E3%83%AB%E6%B0%B7%E6%B2%B3%E6%9C%9F%E3%83%A9%E3%82%B8%E3%82%AA-%E3%83%8E%E3%82%AE%E3%83%84-r/id633488255",
+      "pody": "https://pody.jp/player/3tvc8atR8KKEVf9pcLFU"
     },
     "spotifyShowId": "0KBioNtBLoEXKFHod5JMTk",
     "lastCrawledAt": "2026-11-21"
@@ -2798,5 +2851,138 @@
     },
     "spotifyShowId": "1LQTS77gD9VrUeWkYbXMJY",
     "lastCrawledAt": "2026-11-21"
+  },
+  {
+    "id": "bilingual-news",
+    "title": "バイリンガルニュース (Bilingual News)",
+    "description": "Michael と Mami による台本なし・編集なしの日英バイリンガル・ニュース＆トーク番組。不定期の特別編では研究者やクリエイター等をゲストに迎える。",
+    "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/d8/68/49/d868497c-f3b5-f40d-00d7-514cbdc3ac8b/mza_12097083422146527699.jpg/600x600bb.jpg",
+    "hostIds": [
+      "mami-bilingual",
+      "michael-bilingual"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/show/36rMtvLGfaoGRkVggzxabI",
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%83%90%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-bilingual-news/e17ba4c0-bd8d-0130-2e56-723c91aeae46",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%83%90%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-bilingual-news/id653415937",
+      "x": "https://x.com/bilingual_news"
+    },
+    "spotifyShowId": "36rMtvLGfaoGRkVggzxabI",
+    "lastCrawledAt": "2026-11-21"
+  },
+  {
+    "id": "rebuild-fm",
+    "title": "Rebuild",
+    "description": "宮川達彦がホストを務める、ウェブ開発・プログラミング・モバイル・ガジェットなどの技術や文化についてゲストと語り合うテック系ポッドキャスト。",
+    "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d6/20/fe/d620fea4-8f14-8402-1041-0388a31720e6/mza_1949949944137970976.jpg/600x600bb.jpg",
+    "hostIds": [
+      "tatsuhiko-miyagawa"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/show/4zqDMbg9WSpC5l81gJCfEc",
+      "pocketCasts": "https://pocketcasts.com/podcast/rebuild/65003400-7ee2-0130-04ef-723c91aeae46",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/rebuild/id603013428"
+    },
+    "spotifyShowId": "4zqDMbg9WSpC5l81gJCfEc",
+    "lastCrawledAt": "2026-11-21"
+  },
+  {
+    "id": "yuka-studio",
+    "title": "Podcast by Yuka Studio // ユカスタポッドキャスト",
+    "description": "NYブルックリン在住デジタルクリエイターの大石結花が、テクノロジー、AI、NY生活やクリエイティブの話題を届けるポッドキャスト。",
+    "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/e6/6d/26/e66d2617-c662-bfec-b07b-f3e88cbbf37f/mza_2348551958474994422.jpg/600x600bb.jpg",
+    "hostIds": [
+      "yuka-ohishi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/show/6ZTvir5AICuSIzb1ANd07G",
+      "pocketCasts": "https://pocketcasts.com/podcast/podcast-by-yuka-studio-%E3%83%A6%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/4fe84ee0-777a-013b-f289-0acc26574db2",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/podcast-by-yuka-studio-%E3%83%A6%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/id1665465325"
+    },
+    "spotifyShowId": "6ZTvir5AICuSIzb1ANd07G",
+    "lastCrawledAt": "2026-11-21"
+  },
+  {
+    "id": "sekai-system-radio",
+    "title": "世界システムラジオ",
+    "description": "世界はシステムで成り立っている。そのことを様々な角度から解説していくラジオです。",
+    "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/43/f0/7f43f0ee-3ac5-f516-4c6f-85fc65648056/mza_14368041356396591614.jpg/600x600bb.jpg",
+    "hostIds": [
+      "keita-kawachi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/show/75eqMFIf3hPQ9ynti0qfpV",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E4%B8%96%E7%95%8C%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%A9%E3%82%B8%E3%82%AA/id1845280281",
+      "pocketCasts": "https://pocketcasts.com/podcast/%E4%B8%96%E7%95%8C%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%A9%E3%82%B8%E3%82%AA/4cfae0e0-8ba3-013e-55da-025671e558a9",
+      "pody": "https://pody.jp/player/OtNqBVkNX6ISekDMy8uy"
+    },
+    "spotifyShowId": "75eqMFIf3hPQ9ynti0qfpV",
+    "lastCrawledAt": "2026-11-22"
+  },
+  {
+    "id": "kigyo-hanzai-kenkyusho",
+    "title": "企業犯罪研究所",
+    "description": "「企業犯罪研究所」は、実際に起きた企業不正を「手口の機序」として分解する番組です。第三者委員会の調査報告書、判決文、金融庁などの公的資料だけを土台に、「なぜそんなことが可能だったのか」「なぜ誰も止められなかったのか」を、一段ずつ解きほぐしていきます。",
+    "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/60/96/d8/6096d87b-8271-4e72-6c63-0dbb301f7703/mza_14831793944592673722.jpg/600x600bb.jpg",
+    "hostIds": [
+      "keita-kawachi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/show/033YSubGbPkMOMzr3Mvm42",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E4%BC%81%E6%A5%AD%E7%8A%AF%E7%BD%AA%E7%A0%94%E7%A9%B6%E6%89%80/id6832893061",
+      "pocketCasts": "https://pocketcasts.com/podcast/%E4%BC%81%E6%A5%AD%E7%8A%AF%E7%BD%AA%E7%A0%94%E7%A9%B6%E6%89%80/281ff850-c3c2-013f-9342-0effeb61961b",
+      "pody": "https://pody.jp/player/kXTnqXfkIWZNhvAUk0ux"
+    },
+    "spotifyShowId": "033YSubGbPkMOMzr3Mvm42",
+    "lastCrawledAt": "2026-11-22"
+  },
+  {
+    "id": "kou-shigotojutsu-radio",
+    "title": "コウ・仕事術ラジオ",
+    "description": "勉強が得意な2人（岡島匠・川地啓太）が、仕事関連のテーマごとに本を10冊以上読み込み、学んだ成果を共有していくPodcast番組。",
+    "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/79/23/96/792396f6-1397-f74a-3e4d-48593cfbb7d5/mza_2113972248403177426.jpg/600x600bb.jpg",
+    "hostIds": [
+      "takumi-okajima",
+      "keita-kawachi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/show/0tYgdavOEiZeZPSS9mauNv",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E3%82%B3%E3%82%A6-%E4%BB%95%E4%BA%8B%E8%A1%93%E3%83%A9%E3%82%B8%E3%82%AA/id1758041156",
+      "pocketCasts": "https://pocketcasts.com/podcast/%E3%82%B3%E3%82%A6%E4%BB%95%E4%BA%8B%E8%A1%93%E3%83%A9%E3%82%B8%E3%82%AA/e5f7b660-5400-013d-6b6f-0e42abf03987"
+    },
+    "spotifyShowId": "0tYgdavOEiZeZPSS9mauNv",
+    "lastCrawledAt": "2026-11-22"
+  },
+  {
+    "id": "job-session",
+    "title": "Job Session",
+    "description": "編集者・ジャーナリストの野上英文が、現役の働く世代を迎えて直接インタビューし、日頃どんなことを考えどのように働いているのかを伺うTBSラジオ制作ポッドキャスト。",
+    "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/1e/8c/be1e8c5e-610a-448f-807a-41c56da3bde9/mza_13410301119421505884.jpg/600x600bb.jpg",
+    "hostIds": [
+      "hidefumi-nogami"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/show/2GFAPKgd44oVXQdmjYwQ5M",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/job-session/id1777351536",
+      "pocketCasts": "https://pocketcasts.com/podcast/job-session/cfdd4d30-7d2c-013d-19e5-0acc26574db2"
+    },
+    "spotifyShowId": "2GFAPKgd44oVXQdmjYwQ5M",
+    "lastCrawledAt": "2026-11-22"
+  },
+  {
+    "id": "yabukaraho",
+    "title": "野上英文の「日本全国やぶから訪」",
+    "description": "ジャーナリストの野上英文が、気になる日本各地を“やぶからぼう”に突撃訪問。百戦錬磨の取材力でゲットした、とれたての最新情報や現地でしか聞けない裏話をインタビューする音声ドキュメンタリー番組。",
+    "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/7c/c1/bf/7cc1bfca-b85f-a1b9-69af-d3f52ab755e4/mza_4930556958357023619.jpg/600x600bb.jpg",
+    "hostIds": [
+      "hidefumi-nogami"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/show/6fyn6fAwXoYhVY4N3Eb6ae",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E9%87%8E%E4%B8%8A%E8%8B%B1%E6%96%87%E3%81%AE-%E6%97%A5%E6%9C%AC%E5%85%A8%E5%9B%BD%E3%82%84%E3%81%B6%E3%81%8B%E3%82%89%E8%A8%AA/id1735779899",
+      "pocketCasts": "https://pocketcasts.com/podcast/%E9%87%8E%E4%B8%8A%E8%8B%B1%E6%96%87%E3%81%AE%E6%97%A5%E6%9C%AC%E5%85%A8%E5%9B%BD%E3%82%84%E3%81%B6%E3%81%8B%E3%82%89%E8%A8%AA/280a69d0-c447-013c-8e6a-026f01c62def"
+    },
+    "spotifyShowId": "6fyn6fAwXoYhVY4N3Eb6ae",
+    "lastCrawledAt": "2026-11-22"
   }
 ]

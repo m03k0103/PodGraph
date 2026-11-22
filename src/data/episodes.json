@@ -4563,7 +4563,7 @@
     "title": "#23 【ゲスト:ど素人ホテル再建計画さん】持たざる者が何者かになる魔術。需要を増やす発信の究極系『プロセスエコノミー』を大解剖 前編",
     "publishedAt": "2026-02-23",
     "guestIds": [
-      "doshiroto-hotel"
+      "rikiya-kataoka"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/4WW1wcc3HYXBswKMTHSC1X"
@@ -4575,7 +4575,7 @@
     "title": "#24 【ゲスト:ど素人ホテル再建計画さん】持たざる者が何者かになる魔術。需要を増やす発信の究極系『プロセスエコノミー』を大解剖 後編",
     "publishedAt": "2026-03-02",
     "guestIds": [
-      "doshiroto-hotel"
+      "rikiya-kataoka"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/16OKkLzgf797y9RxJzULT4"
@@ -4587,7 +4587,7 @@
     "title": "#39 【最終審査・前編】ゲスト審査員「ど素人ホテル再建計画」登場！プロが教える値上げとSNSバズの極意",
     "publishedAt": "2026-06-15",
     "guestIds": [
-      "doshiroto-hotel"
+      "rikiya-kataoka"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/4MukbBzgYdVfjjk7xE2hyC"
@@ -4599,7 +4599,7 @@
     "title": "#40 【最終審査・後編】ゲスト審査員「ど素人ホテル再建計画」登場！プロを動かす「要望の解像度」と弱者のSNS逆転戦略",
     "publishedAt": "2026-06-22",
     "guestIds": [
-      "doshiroto-hotel"
+      "rikiya-kataoka"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/4mvr9cpwfWaPWpZhdvg7As"
@@ -4985,7 +4985,9 @@
     "title": "06.教科書ってどうやってできるの?【おしゃべりな理科】",
     "publishedAt": "2025-11-04",
     "guestIds": [
-      "oshaberinarika-host"
+      "satomi-kizuki",
+      "ken-tsuji",
+      "yusuke-morita-rika"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/3tU0ZzIbq2OMCXuRlSQxkx"
@@ -5202,7 +5204,7 @@
     "title": "8/20 LISTENオフ会後半！ 新しく音声配信を始めたいまーちんさんフレンズ＆高見知英さんご登場！",
     "publishedAt": "2024-08-22",
     "guestIds": [
-      "sbcast-host"
+      "chie-takami"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/0d6zwycQXuDkTzEHP6I2rC"
@@ -5302,18 +5304,6 @@
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/5pkq2Hi09E40KCsqmwmgU9"
-    }
-  },
-  {
-    "id": "changer-story-samata",
-    "podcastId": "changer-story",
-    "title": "NOT A HOTEL創業者濵渦伸次とキャピタリスト佐俣アンリの対談",
-    "publishedAt": "2026-06-26",
-    "guestIds": [
-      "anri-samata"
-    ],
-    "links": {
-      "spotify": "https://open.spotify.com/episode/3M95ZxTJ35bx780oubq6hC"
     }
   },
   {
@@ -5938,7 +5928,7 @@
     "title": "どう思います？今のポッドキャスト～元祖ポッドキャスター・佐藤新一さんに聞く（前編） ＃２２３",
     "publishedAt": "2025-07-20",
     "guestIds": [
-      "japan-podcast-assoc"
+      "shinichi-sato"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/27DUEaF3qRE01T99ZFLIgX"
@@ -6338,7 +6328,7 @@
     "title": "7/16 ゆうすけさんがゲストに！ 日本ポッドキャスト協会のイベント『ポッドキャスト配信リレー2026』を紹介！",
     "publishedAt": "2026-07-16",
     "guestIds": [
-      "japan-podcast-assoc"
+      "shinichi-sato"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/1TG63BpWOkdEX62fqVtTBM"
@@ -6434,7 +6424,7 @@
     "title": "【土曜版 #69】Podcastと真逆の制作論。SNSショート動画の「弱者マーケティング」とは（ゲスト：ど素人ホテル再建計画さん）",
     "publishedAt": "2026-03-13",
     "guestIds": [
-      "doshiroto-hotel"
+      "rikiya-kataoka"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/0p75aWtCD3gPRFufQkTnyo"
@@ -6940,7 +6930,7 @@
     "title": "「ど素人」だからこそできるSNSコンサルでなんでもバズらせる？ど素人ホテル再建計画のノウハウすべての聞き出します。 UNPLUGGED PODCAST Ep. 05",
     "publishedAt": "2025-12-15",
     "guestIds": [
-      "doshiroto-hotel"
+      "rikiya-kataoka"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/5J6iQaJNkymX4PajM61evT"
@@ -7457,6 +7447,495 @@
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/6g5sfowtTSsOOZAmMP3GNT"
+    }
+  },
+  {
+    "id": "rebuild-fm-mami-bilingual-5wf34cec",
+    "podcastId": "rebuild-fm",
+    "title": "168: You Would Drive Your Car with D-Pad (Mami, Michael)",
+    "publishedAt": "2016-12-17",
+    "guestIds": [
+      "mami-bilingual",
+      "michael-bilingual"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/5WF34CEcjwdUFgDJfzdQR4"
+    }
+  },
+  {
+    "id": "rebuild-fm-michael-bilingual-5hcug1is",
+    "podcastId": "rebuild-fm",
+    "title": "253: All the Pepper Went to Inaka (Michael, Mami)",
+    "publishedAt": "2019-11-18",
+    "guestIds": [
+      "michael-bilingual",
+      "mami-bilingual"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/5Hcug1ISAspImoqTfoeimk"
+    }
+  },
+  {
+    "id": "rebuild-fm-mami-bilingual-1rvmikcn",
+    "podcastId": "rebuild-fm",
+    "title": "267: Technologically Archaic (mami)",
+    "publishedAt": "2020-05-05",
+    "guestIds": [
+      "mami-bilingual"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/1RVMiKCNvJrsBLCPre6Q3E"
+    }
+  },
+  {
+    "id": "rebuild-fm-mami-bilingual-5awsylud",
+    "podcastId": "rebuild-fm",
+    "title": "334: It's Just Hype (mami, michael)",
+    "publishedAt": "2022-05-05",
+    "guestIds": [
+      "mami-bilingual",
+      "michael-bilingual"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/5AWsyLUdXdmHpnzO91UnaG"
+    }
+  },
+  {
+    "id": "rebuild-fm-mami-bilingual-73rxdkj8",
+    "podcastId": "rebuild-fm",
+    "title": "363: Vibes Alone Are Not Enough (mami)",
+    "publishedAt": "2023-06-22",
+    "guestIds": [
+      "mami-bilingual"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/73rXdKJ8aQ6iM8gYxacMLu"
+    }
+  },
+  {
+    "id": "rebuild-fm-mami-bilingual-0kclk30b",
+    "podcastId": "rebuild-fm",
+    "title": "431: Nonessential Workers (mami)",
+    "publishedAt": "2026-08-26",
+    "guestIds": [
+      "mami-bilingual"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/0KcLk30bbHA7a2t3lKbfrA"
+    }
+  },
+  {
+    "id": "rebuild-fm-yuka-ohishi-0jxy4yb5",
+    "podcastId": "rebuild-fm",
+    "title": "202: AI versus AI (yuka)",
+    "publishedAt": "2018-02-20",
+    "guestIds": [
+      "yuka-ohishi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/0Jxy4yB5FIZuMrJL5szCqc"
+    }
+  },
+  {
+    "id": "rebuild-fm-yuka-ohishi-0n04q7to",
+    "podcastId": "rebuild-fm",
+    "title": "391: Miyagawa Intelligence (yuka)",
+    "publishedAt": "2024-08-18",
+    "guestIds": [
+      "yuka-ohishi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/0N04Q7toFOFNwXmf1llMWy"
+    }
+  },
+  {
+    "id": "yuka-studio-mami-bilingual-5zwxoko0",
+    "podcastId": "yuka-studio",
+    "title": "Ep.67 バイリンガルニュース Mamiさんとスペシャル雑談回🫶 #ユカスタポッドキャスト",
+    "publishedAt": "2024-07-19",
+    "guestIds": [
+      "mami-bilingual"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/5ZWxoKo0Hc2T15EYiYSWVL"
+    }
+  },
+  {
+    "id": "yuka-studio-tatsuhiko-miyagawa-0g9kpc2h",
+    "podcastId": "yuka-studio",
+    "title": "Ep.49 Rebuild.fm 宮川さんとテックニュース雑談回🎙️",
+    "publishedAt": "2024-03-01",
+    "guestIds": [
+      "tatsuhiko-miyagawa"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/0g9kPc2helXzHBb6ABzgZ1"
+    }
+  },
+  {
+    "id": "bilingual-news-tatsuhiko-miyagawa-6w0wkhun",
+    "podcastId": "bilingual-news",
+    "title": "163. 特別編 Miyagawa 05.28.15",
+    "publishedAt": "2015-05-28",
+    "guestIds": [
+      "tatsuhiko-miyagawa"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/6W0WkHundDa3aAebONBD0h"
+    }
+  },
+  {
+    "id": "bilingual-news-tatsuhiko-miyagawa-1uz7eme0",
+    "podcastId": "bilingual-news",
+    "title": "249. 特別編 Miyagawa 01.26.17",
+    "publishedAt": "2017-01-26",
+    "guestIds": [
+      "tatsuhiko-miyagawa"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/1Uz7EmE0sOTXAlLv2FPp44"
+    }
+  },
+  {
+    "id": "bilingual-news-tatsuhiko-miyagawa-5jeyqdzq",
+    "podcastId": "bilingual-news",
+    "title": "388. 特別編 Miyagawa 11.14.19",
+    "publishedAt": "2019-11-14",
+    "guestIds": [
+      "tatsuhiko-miyagawa"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/5JeYQdzQQaBvFI3THw4P6G"
+    }
+  },
+  {
+    "id": "bilingual-news-tatsuhiko-miyagawa-2wykzc9z",
+    "podcastId": "bilingual-news",
+    "title": "510. 特別編 Miyagawa 05.05.22",
+    "publishedAt": "2022-05-05",
+    "guestIds": [
+      "tatsuhiko-miyagawa"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/2wykZC9z9U1BnNT2ZLdTlc"
+    }
+  },
+  {
+    "id": "bilingual-news-yuka-ohishi-68afoc4k",
+    "podcastId": "bilingual-news",
+    "title": "632. 特別編 Yuka Ohishi 10.17.24",
+    "publishedAt": "2024-10-16",
+    "guestIds": [
+      "yuka-ohishi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/68afoC4kFS6W34qitlYiMb"
+    }
+  },
+  {
+    "id": "listen-news-tatsuhiko-miyagawa-7j8otmzi",
+    "podcastId": "listen-news",
+    "title": "12/3 ポッドキャスターインタビュー・宮川達彦さん【Rebuild】",
+    "publishedAt": "2024-12-03",
+    "guestIds": [
+      "tatsuhiko-miyagawa"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/7J8otMziiethmPycLkYU9e"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260401",
+    "podcastId": "sekai-system-radio",
+    "title": "#7-4 【利他×SNS】4つの条件で検証したら、SNSは\"利己的な設計\"だった【世界システムラジオ】",
+    "publishedAt": "2026-04-01",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/4NcwvKSL7K3kb7oLfps0tn",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/7-4-%E5%88%A9%E4%BB%96-sns-4%E3%81%A4%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%81%A7%E6%A4%9C%E8%A8%BC%E3%81%97%E3%81%9F%E3%82%89-sns%E3%81%AF-%E5%88%A9%E5%B7%B1%E7%9A%84%E3%81%AA%E8%A8%AD%E8%A8%88-%E3%81%A0%E3%81%A3%E3%81%9F-%E4%B8%96%E7%95%8C%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%A9%E3%82%B8%E3%82%AA/id1845280281?i=1000758526268"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260325",
+    "podcastId": "sekai-system-radio",
+    "title": "#7-3 【目から鱗】なぜ計画的な善行は利他ではないのか｜中動態・窯変・オートマティズムで理解する本当の助け合い【世界システムラジオ】",
+    "publishedAt": "2026-03-25",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/1NpunRGV1CvQ8Tfuc7bFa9",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/7-3-%E7%9B%AE%E3%81%8B%E3%82%89%E9%B1%97-%E3%81%AA%E3%81%9C%E8%A8%88%E7%94%BB%E7%9A%84%E3%81%AA%E5%96%84%E8%A1%8C%E3%81%AF%E5%88%A9%E4%BB%96%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%81%AE%E3%81%8B-%E4%B8%AD%E5%8B%95%E6%85%8B-%E7%AA%AF%E5%A4%89-%E3%82%AA%E3%83%BC%E3%83%88%E3%83%9E%E3%83%86%E3%82%A3%E3%82%BA%E3%83%A0%E3%81%A7%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B%E6%9C%AC%E5%BD%93%E3%81%AE%E5%8A%A9%E3%81%91%E5%90%88%E3%81%84/id1845280281?i=1000757139803"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260318",
+    "podcastId": "sekai-system-radio",
+    "title": "#7-2 【盲点だった】善意が暴力になる瞬間｜利他と自己犠牲の決定的な1つの違い【世界システムラジオ】",
+    "publishedAt": "2026-03-18",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/16XYejgCo7osEI2fpJTKlP",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/7-2-%E7%9B%B2%E7%82%B9%E3%81%A0%E3%81%A3%E3%81%9F-%E5%96%84%E6%84%8F%E3%81%8C%E6%9A%B4%E5%8A%9B%E3%81%AB%E3%81%AA%E3%82%8B%E7%9E%AC%E9%96%93-%E5%88%A9%E4%BB%96%E3%81%A8%E8%87%AA%E5%B7%B1%E7%8A%A0%E7%89%B2%E3%81%AE%E6%B1%BA%E5%AE%9A%E7%9A%84%E3%81%AA1%E3%81%A4%E3%81%AE%E9%81%95%E3%81%84-%E4%B8%96%E7%95%8C%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%A9%E3%82%B8%E3%82%AA/id1845280281?i=1000755844866"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260311",
+    "podcastId": "sekai-system-radio",
+    "title": "#7-1 【利他＝優しさ？】9割が誤解している「人のため」の本当の意味｜空海の教えが深すぎた【世界システムラジオ】",
+    "publishedAt": "2026-03-11",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/6eURt0V7WXsTjtZWbEKXJP",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/7-1-%E5%88%A9%E4%BB%96-%E5%84%AA%E3%81%97%E3%81%95-9%E5%89%B2%E3%81%8C%E8%AA%A4%E8%A7%A3%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B-%E4%BA%BA%E3%81%AE%E3%81%9F%E3%82%81-%E3%81%AE%E6%9C%AC%E5%BD%93%E3%81%AE%E6%84%8F%E5%91%B3-%E7%A9%BA%E6%B5%B7%E3%81%AE%E6%95%99%E3%81%88%E3%81%8C%E6%B7%B1%E3%81%99%E3%81%8E%E3%81%9F-%E4%B8%96%E7%95%8C%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%A9%E3%82%B8%E3%82%AA/id1845280281?i=1000754563521"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260304",
+    "podcastId": "sekai-system-radio",
+    "title": "#6番外編【意外】多様なリーダーシップについてけんすうが語る決定的な違い",
+    "publishedAt": "2026-03-04",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/1u41Tfy55PG4j0EI4aKKfN",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/6%E7%95%AA%E5%A4%96%E7%B7%A8-%E6%84%8F%E5%A4%96-%E5%A4%9A%E6%A7%98%E3%81%AA%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%91%E3%82%93%E3%81%99%E3%81%86%E3%81%8C%E8%AA%9E%E3%82%8B%E6%B1%BA%E5%AE%9A%E7%9A%84%E3%81%AA%E9%81%95%E3%81%84/id1845280281?i=1000752951140"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260304-2",
+    "podcastId": "sekai-system-radio",
+    "title": "#6総集編 【全5回完全版】リーダーにならなくていい。フォロワーにもならなくていい。第三の働き方【総集編】",
+    "publishedAt": "2026-03-04",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/61wNTlojEATl06Qr8oR8DW",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/6%E7%B7%8F%E9%9B%86%E7%B7%A8-%E5%85%A85%E5%9B%9E%E5%AE%8C%E5%85%A8%E7%89%88-%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%8F%E3%81%A6%E3%81%84%E3%81%84-%E3%83%95%E3%82%A9%E3%83%AD%E3%83%AF%E3%83%BC%E3%81%AB%E3%82%82%E3%81%AA%E3%82%89%E3%81%AA%E3%81%8F%E3%81%A6%E3%81%84%E3%81%84-%E7%AC%AC%E4%B8%89%E3%81%AE%E5%83%8D%E3%81%8D%E6%96%B9-%E7%B7%8F%E9%9B%86%E7%B7%A8/id1845280281?i=1000752951281"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260225",
+    "podcastId": "sekai-system-radio",
+    "title": "#6-5 【明日から使える】リーダーシップを\"分担\"すると組織が劇的に変わる｜シェアードリーダーシップ入門",
+    "publishedAt": "2026-02-25",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/7n1Q4iz4uoddWpTyr5oGfp",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/6-5-%E6%98%8E%E6%97%A5%E3%81%8B%E3%82%89%E4%BD%BF%E3%81%88%E3%82%8B-%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%82%92-%E5%88%86%E6%8B%85-%E3%81%99%E3%82%8B%E3%81%A8%E7%B5%84%E7%B9%94%E3%81%8C%E5%8A%87%E7%9A%84%E3%81%AB%E5%A4%89%E3%82%8F%E3%82%8B-%E3%82%B7%E3%82%A7%E3%82%A2%E3%83%BC%E3%83%89%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E5%85%A5%E9%96%80/id1845280281?i=1000751256280"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260218",
+    "podcastId": "sekai-system-radio",
+    "title": "#6-4 【令和の働き方】スキルは欲しいが責任は不要？ポジティブ・フォロワーの台頭",
+    "publishedAt": "2026-02-18",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/3gyZ6BQv47GqkluWewRqi1",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/6-4-%E4%BB%A4%E5%92%8C%E3%81%AE%E5%83%8D%E3%81%8D%E6%96%B9-%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%AF%E6%AC%B2%E3%81%97%E3%81%84%E3%81%8C%E8%B2%AC%E4%BB%BB%E3%81%AF%E4%B8%8D%E8%A6%81-%E3%83%9D%E3%82%B8%E3%83%86%E3%82%A3%E3%83%96-%E3%83%95%E3%82%A9%E3%83%AD%E3%83%AF%E3%83%BC%E3%81%AE%E5%8F%B0%E9%A0%AD/id1845280281?i=1000750222266"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260211",
+    "podcastId": "sekai-system-radio",
+    "title": "#6-3 【なぜ増えた？】リーダーを拒否する人が50％に達した3つの社会背景",
+    "publishedAt": "2026-02-11",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/0CaKjWx2Wjohd2GalkgNTT",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/6-3-%E3%81%AA%E3%81%9C%E5%A2%97%E3%81%88%E3%81%9F-%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%82%92%E6%8B%92%E5%90%A6%E3%81%99%E3%82%8B%E4%BA%BA%E3%81%8C50-%E3%81%AB%E9%81%94%E3%81%97%E3%81%9F3%E3%81%A4%E3%81%AE%E7%A4%BE%E4%BC%9A%E8%83%8C%E6%99%AF/id1845280281?i=1000749145514"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260204",
+    "podcastId": "sekai-system-radio",
+    "title": "#6-2 【衝撃】リーダーは「才能」じゃない。2つの軸で解明する科学的リーダーシップ",
+    "publishedAt": "2026-02-04",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/6ccfy2GN8dsgXr6BY5gOWo",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/6-2-%E8%A1%9D%E6%92%83-%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AF-%E6%89%8D%E8%83%BD-%E3%81%98%E3%82%83%E3%81%AA%E3%81%84-2%E3%81%A4%E3%81%AE%E8%BB%B8%E3%81%A7%E8%A7%A3%E6%98%8E%E3%81%99%E3%82%8B%E7%A7%91%E5%AD%A6%E7%9A%84%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97/id1845280281?i=1000747928632"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260128",
+    "podcastId": "sekai-system-radio",
+    "title": "#6-1 【意外】カリスマは幻想だった？マックス・ヴェーバーが解き明かす正体",
+    "publishedAt": "2026-01-28",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/5tP2SYcdIBWJWfjEG2mIb3",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/6-1-%E6%84%8F%E5%A4%96-%E3%82%AB%E3%83%AA%E3%82%B9%E3%83%9E%E3%81%AF%E5%B9%BB%E6%83%B3%E3%81%A0%E3%81%A3%E3%81%9F-%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9-%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%90%E3%83%BC%E3%81%8C%E8%A7%A3%E3%81%8D%E6%98%8E%E3%81%8B%E3%81%99%E6%AD%A3%E4%BD%93/id1845280281?i=1000746922725"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260121",
+    "podcastId": "sekai-system-radio",
+    "title": "#5総集編 【保存版】言語化の全てがわかる110分｜歴史・権力・暗黙知まで",
+    "publishedAt": "2026-01-21",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/5ZAfhfmEt07CgscFds5OzA",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/5%E7%B7%8F%E9%9B%86%E7%B7%A8-%E4%BF%9D%E5%AD%98%E7%89%88-%E8%A8%80%E8%AA%9E%E5%8C%96%E3%81%AE%E5%85%A8%E3%81%A6%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B110%E5%88%86-%E6%AD%B4%E5%8F%B2-%E6%A8%A9%E5%8A%9B-%E6%9A%97%E9%BB%99%E7%9F%A5%E3%81%BE%E3%81%A7/id1845280281?i=1000746016054"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20260121-2",
+    "podcastId": "sekai-system-radio",
+    "title": "#5番外編【意外すぎた】けんすうが2ちゃんねるで叩かれ続けた結果、言語化力が覚醒した話",
+    "publishedAt": "2026-01-21",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/4gbaBrU8JVWXxAz6tV3y3T",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/5%E7%95%AA%E5%A4%96%E7%B7%A8-%E6%84%8F%E5%A4%96%E3%81%99%E3%81%8E%E3%81%9F-%E3%81%91%E3%82%93%E3%81%99%E3%81%86%E3%81%8C2%E3%81%A1%E3%82%83%E3%82%93%E3%81%AD%E3%82%8B%E3%81%A7%E5%8F%A9%E3%81%8B%E3%82%8C%E7%B6%9A%E3%81%91%E3%81%9F%E7%B5%90%E6%9E%9C-%E8%A8%80%E8%AA%9E%E5%8C%96%E5%8A%9B%E3%81%8C%E8%A6%9A%E9%86%92%E3%81%97%E3%81%9F%E8%A9%B1/id1845280281?i=1000746016005"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20251231",
+    "podcastId": "sekai-system-radio",
+    "title": "#5-2 SNSで気持ちを書ける理由は明治時代にある",
+    "publishedAt": "2025-12-31",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/3TuS4EBrFQlIwHTpvPkXjU",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/5-2-sns%E3%81%A7%E6%B0%97%E6%8C%81%E3%81%A1%E3%82%92%E6%9B%B8%E3%81%91%E3%82%8B%E7%90%86%E7%94%B1%E3%81%AF%E6%98%8E%E6%B2%BB%E6%99%82%E4%BB%A3%E3%81%AB%E3%81%82%E3%82%8B/id1845280281?i=1000743291817"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20251224",
+    "podcastId": "sekai-system-radio",
+    "title": "#5-1 「言語化」の構造──なぜ私たちは言葉にできないと不安なのか",
+    "publishedAt": "2025-12-24",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/5sR3jdpjn3wTvv38KKoHFd",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/5-1-%E8%A8%80%E8%AA%9E%E5%8C%96-%E3%81%AE%E6%A7%8B%E9%80%A0-%E3%81%AA%E3%81%9C%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AF%E8%A8%80%E8%91%89%E3%81%AB%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%8D%E5%AE%89%E3%81%AA%E3%81%AE%E3%81%8B/id1845280281?i=1000742589244"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20251217",
+    "podcastId": "sekai-system-radio",
+    "title": "#4番外編 分割キーボード沼と「エモい」の正体を言語化する会議",
+    "publishedAt": "2025-12-17",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/3lIyGTwSbksPwED7Z5y9dL",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/4%E7%95%AA%E5%A4%96%E7%B7%A8-%E5%88%86%E5%89%B2%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E6%B2%BC%E3%81%A8-%E3%82%A8%E3%83%A2%E3%81%84-%E3%81%AE%E6%AD%A3%E4%BD%93%E3%82%92%E8%A8%80%E8%AA%9E%E5%8C%96%E3%81%99%E3%82%8B%E4%BC%9A%E8%AD%B0/id1845280281?i=1000741649338"
+    }
+  },
+  {
+    "id": "sekai-system-radio-20251205",
+    "podcastId": "sekai-system-radio",
+    "title": "#3番外編 推し活とインターネットコミュニティ、そして次はコミュ力へ",
+    "publishedAt": "2025-12-05",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/3d0G8g9B58g6MQDbNXjz6r",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/3%E7%95%AA%E5%A4%96%E7%B7%A8-%E6%8E%A8%E3%81%97%E6%B4%BB%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3-%E3%81%9D%E3%81%97%E3%81%A6%E6%AC%A1%E3%81%AF%E3%82%B3%E3%83%9F%E3%83%A5%E5%8A%9B%E3%81%B8/id1845280281?i=1000739849586"
+    }
+  },
+  {
+    "id": "sekai-system-radio-1",
+    "podcastId": "sekai-system-radio",
+    "title": "#1 【真犯人は時計】SNSで焦る、老後が不安、時間を無駄にした…全部コイツのせいだった",
+    "publishedAt": "2025-10-08",
+    "guestIds": [
+      "kensuu"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/7nuXkQqNfPUPQtszZ99zcb",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/1-%E7%9C%9F%E7%8A%AF%E4%BA%BA%E3%81%AF%E6%99%82%E8%A8%88-sns%E3%81%A7%E7%84%A6%E3%82%8B-%E8%80%81%E5%BE%8C%E3%81%8C%E4%B8%8D%E5%AE%89-%E6%99%82%E9%96%93%E3%82%92%E7%84%A1%E9%A7%84%E3%81%AB%E3%81%97%E3%81%9F-%E5%85%A8%E9%83%A8%E3%82%B3%E3%82%A4%E3%83%84%E3%81%AE%E3%81%9B%E3%81%84%E3%81%A0%E3%81%A3%E3%81%9F/id1845280281?i=1000731137015"
+    }
+  },
+  {
+    "id": "media-talk-20210916",
+    "podcastId": "media-talk",
+    "title": "#48-3 時ならぬ「弓と馬」ブーム到来　インドネシアの若者に何が起きている",
+    "publishedAt": "2021-09-16",
+    "guestIds": [
+      "hidefumi-nogami"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/7K5u9SF0V0pRt81r61YQkc"
+    }
+  },
+  {
+    "id": "media-talk-20210909",
+    "podcastId": "media-talk",
+    "title": "#48-2 なぜか「メンタイ」、ジャカルタで人気　ひとあじ違う和食の進化",
+    "publishedAt": "2021-09-09",
+    "guestIds": [
+      "hidefumi-nogami"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/67FvnVVhS3IlCWU0Ge8z2l"
+    }
+  },
+  {
+    "id": "media-talk-20210902",
+    "podcastId": "media-talk",
+    "title": "#48-1 コロナ下、観光地はどう生き残るのか　バリ島に見るサバイバル",
+    "publishedAt": "2021-09-02",
+    "guestIds": [
+      "hidefumi-nogami"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/6NeFV0x1jaWb78fnFK5sq2"
+    }
+  },
+  {
+    "id": "news-no-genba-63",
+    "podcastId": "news-no-genba",
+    "title": "#63 ギガ足りず、子どもが密集　「パケット配布」始めた政府",
+    "publishedAt": "2020-10-22",
+    "guestIds": [
+      "hidefumi-nogami"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/7aLSgHv7LJRSckSZuCR2gl"
+    }
+  },
+  {
+    "id": "news-no-genba-62",
+    "podcastId": "news-no-genba",
+    "title": "#62 海外駐在員、コロナで悩む　ひょっとして私はいらない？",
+    "publishedAt": "2020-10-21",
+    "guestIds": [
+      "hidefumi-nogami"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/2JdKyaGEFUxzTqXwWNGvo1"
     }
   }
 ]

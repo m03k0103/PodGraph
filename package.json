@@ -10,7 +10,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "sync:spotify": "tsx scripts/fetch-spotify.ts",
-    "approve:candidates": "tsx scripts/approve-candidates.ts"
+    "approve:candidates": "tsx scripts/approve-candidates.ts",
+    "crawl": "tsx scripts/crawl.ts"
   },
   "dependencies": {
     "lucide-react": "^1.16.0",
