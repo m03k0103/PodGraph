@@ -46,6 +46,14 @@ describe('adminStats & hidden AdminDashboard requirements', () => {
     expect(rebuild!.connectedPodcastCount).toBeGreaterThanOrEqual(3);
     expect(rebuild!.incomingGuestEpisodeCount).toBeGreaterThanOrEqual(8);
     expect(rebuild!.outgoingGuestEpisodeCount).toBeGreaterThanOrEqual(5);
+    expect(rebuild!.incomingGuestPodcastCount).toBeGreaterThanOrEqual(2);
+    expect(rebuild!.incomingGuestPodcastCount).toBeLessThan(
+      rebuild!.incomingGuestEpisodeCount
+    );
+    expect(rebuild!.outgoingGuestPodcastCount).toBeGreaterThanOrEqual(2);
+    expect(rebuild!.outgoingGuestPodcastCount).toBeLessThan(
+      rebuild!.outgoingGuestEpisodeCount
+    );
 
     const miyagawa = podcasterRows.find(
       (r) => r.podcaster.id === 'tatsuhiko-miyagawa'
@@ -53,12 +61,15 @@ describe('adminStats & hidden AdminDashboard requirements', () => {
     expect(miyagawa).toBeDefined();
     expect(miyagawa!.role).toBe('active-host');
     expect(miyagawa!.guestEpisodeCount).toBeGreaterThanOrEqual(5);
+    expect(miyagawa!.guestPodcastCount).toBeGreaterThanOrEqual(2);
+    expect(miyagawa!.guestPodcastCount).toBeLessThan(miyagawa!.guestEpisodeCount);
     expect(miyagawa!.coStarCount).toBeGreaterThanOrEqual(3);
 
     const shinoda = podcasterRows.find((r) => r.podcaster.id === 'makiko-shinoda');
     expect(shinoda).toBeDefined();
     expect(shinoda!.role).toBe('guest-only');
     expect(shinoda!.guestEpisodeCount).toBeGreaterThanOrEqual(1);
+    expect(shinoda!.guestPodcastCount).toBeGreaterThanOrEqual(1);
   });
 
   it('has no navigation link to ?admin or #admin from the public main view components', () => {

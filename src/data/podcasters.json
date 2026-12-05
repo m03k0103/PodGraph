@@ -86,12 +86,13 @@
     "id": "ryunosuke-murokoshi",
     "name": "室越 龍之介",
     "aliases": [
+      "muro",
       "室越さん",
       "室越龍之介",
       "むろこし",
       "Ryunosuke Murokoshi"
     ],
-    "bio": "株式会社COTEN 文化人類学研究者。『歴史を面白く学ぶコテンラジオ （COTEN RADIO）』元MC・リサーチャー。",
+    "bio": "アンソロポロジスト、人文学ゼミ「le Tonneau」主宰。『アポカリ』『新日本駄洒落協会』『のらじお』『どうせ死ぬ三人』パーソナリティ（『コテンラジオ』元MC）。",
     "links": {
       "x": "https://x.com/ryunosukemuro"
     }
@@ -782,8 +783,10 @@
     "aliases": [
       "設楽悠介"
     ],
-    "bio": "幻冬舎「あたらしい経済」編集長。『Podcast総研』パーソナリティ。",
-    "links": {}
+    "bio": "幻冬舎「あたらしい経済」編集長。『Podcast総研』『二番経営 〜組織を支えるNo.2の悲喜こもごも〜』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/ysksdr"
+    }
   },
   {
     "id": "samuibotaro",
@@ -935,10 +938,11 @@
     "id": "isaac-takeu",
     "name": "アイザック",
     "aliases": [
+      "Isaac",
       "Isaac Y. Takeu",
       "アイザック・ワイ・タクー"
     ],
-    "bio": "株式会社GOLDNRUSH 代表取締役CEO。『UNPLUGGED PODCAST』メインMC。",
+    "bio": "株式会社GOLDNRUSH 代表取締役CEO。『UNPLUGGED PODCAST』『GOLDNRUSH PODCAST』メインMC。",
     "links": {}
   },
   {
@@ -2006,5 +2010,972 @@
     "links": {
       "x": "https://x.com/Hi_noga3"
     }
+  },
+  {
+    "id": "kosuke-shinagawa",
+    "name": "品川 皓亮",
+    "aliases": [
+      "品川皓亮",
+      "しながわ"
+    ],
+    "bio": "元弁護士・株式会社COTEN 歴史調査チーム。『日本一たのしい哲学ラジオ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/kosuke_shina"
+    }
+  },
+  {
+    "id": "tasshi-tanotetsu",
+    "name": "タッシー",
+    "aliases": [
+      "TASSHI",
+      "田島智之"
+    ],
+    "bio": "ロックバンド Aqua Timez ドラム担当・ビジネスパーソン。『日本一たのしい哲学ラジオ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/tasshi_drummer"
+    }
+  },
+  {
+    "id": "yasuhide-katsumi",
+    "name": "勝見 靖英",
+    "aliases": [
+      "勝見靖英"
+    ],
+    "bio": "株式会社オーツー・パートナーズ取締役。『二番経営 〜組織を支えるNo.2の悲喜こもごも〜』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "ai-kawaguchi",
+    "name": "川口 あい",
+    "aliases": [
+      "川口あい"
+    ],
+    "bio": "NewsPicks for WE 編集長。『Beyond WOMANSHIP』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/kawaguchiai"
+    }
+  },
+  {
+    "id": "kaori-tsuji",
+    "name": "辻 香織",
+    "aliases": [
+      "辻香織"
+    ],
+    "bio": "NewsPicks for WE 企画担当。『Beyond WOMANSHIP』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "hiromi-sato-womanship",
+    "name": "佐藤 裕美",
+    "aliases": [
+      "佐藤裕美"
+    ],
+    "bio": "NewsPicks for WE プロジェクトリーダー。『Beyond WOMANSHIP』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/satoyoume"
+    }
+  },
+  {
+    "id": "hayato-soretetsu",
+    "name": "ハヤト",
+    "aliases": [
+      "菅野 隼人",
+      "菅野隼人"
+    ],
+    "bio": "『哲学の楽しみ方を探求する〜それ哲ラジオ』パーソナリティ（弟）。",
+    "links": {}
+  },
+  {
+    "id": "kyosuke-soretetsu",
+    "name": "きょうすけ",
+    "aliases": [
+      "菅野 京介"
+    ],
+    "bio": "『哲学の楽しみ方を探求する〜それ哲ラジオ』パーソナリティ（兄）。",
+    "links": {}
+  },
+  {
+    "id": "yukiko-takamura",
+    "name": "高村 由紀子",
+    "aliases": [
+      "高村由紀子",
+      "プロ患者たかむら"
+    ],
+    "bio": "『とにかく老けたくないもので。』パーソナリティ（「プロの患者」）。",
+    "links": {}
+  },
+  {
+    "id": "yuki-ichihara",
+    "name": "市原 佑紀",
+    "aliases": [
+      "市原佑紀",
+      "ゆき先生"
+    ],
+    "bio": "形成外科専門医・目黒げんクリニック院長。『とにかく老けたくないもので。』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "keiko-countryman",
+    "name": "keiko",
+    "aliases": [],
+    "bio": "『カントリーマンラジオ』メンバー。",
+    "links": {}
+  },
+  {
+    "id": "megumi-countryman",
+    "name": "めぐみ",
+    "aliases": [],
+    "bio": "『カントリーマンラジオ』メンバー。",
+    "links": {}
+  },
+  {
+    "id": "mokuzu-countryman",
+    "name": "藻屑",
+    "aliases": [],
+    "bio": "『カントリーマンラジオ』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "konitan",
+    "name": "コニタン",
+    "aliases": [],
+    "bio": "『コニタンの人生中毒』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "martin-opens",
+    "name": "マーティン",
+    "aliases": [
+      "マーシー",
+      "nakamasa"
+    ],
+    "bio": "『OPENSのラジオ』『相席シネマ』『femsta フェムスタ 男性だからわからない、を卒業する。』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "tomomii-meyasubako",
+    "name": "ともみぃ",
+    "aliases": [],
+    "bio": "双子のポッドキャスト『りんたろうの科学クイズ（中学生になりました！）』運営・保護者。",
+    "links": {}
+  },
+  {
+    "id": "suki-codechords",
+    "name": "すき",
+    "aliases": [],
+    "bio": "『Code Chords コードコード』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "satono-chinnovation",
+    "name": "さとの",
+    "aliases": [],
+    "bio": "『知ノベーション（Chi-Innovation）』『ニッチ曜日のゆるばたトーク ⚚ チャンネル』『声でたどる物語～朗読の本棚』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "minami-no-tamago",
+    "name": "南のたまご",
+    "aliases": [],
+    "bio": "『南のたまごが転がるように🥚🌴』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "machako-machalog",
+    "name": "まちゃこ",
+    "aliases": [],
+    "bio": "『まちゃろぐPodcast』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "joruno-madogiwa",
+    "name": "じょるの",
+    "aliases": [],
+    "bio": "『絶望の窓際族』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "madara-no-kakkazan",
+    "name": "斑の活火山",
+    "aliases": [],
+    "bio": "『ケルベロスの斑』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "mie-ningen",
+    "name": "mie",
+    "aliases": [],
+    "bio": "『「私たちは人間になろうとしている」』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "norider-bungu",
+    "name": "のりだー",
+    "aliases": [],
+    "bio": "『いとしの文具　あなたの好きな文房具を教えてください』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "fugo-dokuhaku",
+    "name": "フーゴ",
+    "aliases": [],
+    "bio": "『ドクハク』『焼石に戯言。』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "sotto-osho",
+    "name": "sotto",
+    "aliases": [],
+    "bio": "『和尚は逃げても寺は逃げない』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "mas-hajimete",
+    "name": "mas",
+    "aliases": [],
+    "bio": "『はじめてはじめました』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "keiji-spacevolcano",
+    "name": "ケージ",
+    "aliases": [],
+    "bio": "『make friends 実験Radio【Space Volcano!】』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "mo-oiwai",
+    "name": "Mo",
+    "aliases": [],
+    "bio": "『毎日お祝いしよう！』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "lucky-ishigaki",
+    "name": "らっきー",
+    "aliases": [],
+    "bio": "『石垣ラジオ』『ハルサーのつぶやき』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "sachie-meyasubako",
+    "name": "さちえ",
+    "aliases": [],
+    "bio": "『完全人間ランドの目安箱』ゲスト出演（ポッドキャスト『CHIMATA NO OKAN』等）。",
+    "links": {}
+  },
+  {
+    "id": "haruka-teacher",
+    "name": "はるか",
+    "aliases": [],
+    "bio": "元小学校教師。第5回 JAPAN PODCAST AWARDS 大賞『子育てのラジオ「Teacher Teacher」』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "hitoshi-teacher",
+    "name": "ひとし",
+    "aliases": [],
+    "bio": "ラジオ番組プロデューサー。『子育てのラジオ「Teacher Teacher」』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "miopapa-meyasubako",
+    "name": "みおパパ",
+    "aliases": [],
+    "bio": "ポッドキャスト『みパラジ』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "mike-oregio",
+    "name": "mike",
+    "aliases": [],
+    "bio": "『俺のラジオ』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "joji-kuruu-ani",
+    "name": "常時狂う兄",
+    "aliases": [],
+    "bio": "『クローザーズのラジオ』『違和感ラジオ。イワジオ。』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "maiko-opens",
+    "name": "MAIKO",
+    "aliases": [],
+    "bio": "『OPENSのラジオ』『性ラジオ』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "john-heibon",
+    "name": "ジョン",
+    "aliases": [],
+    "bio": "『ジョンの平凡ラジオ』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "sowa-futa",
+    "name": "sowa",
+    "aliases": [],
+    "bio": "『蓋をあける』（旧：わからないしわすれる）パーソナリティ。",
+    "links": {
+      "x": "https://x.com/sowa_ice_cream"
+    }
+  },
+  {
+    "id": "tatsuya-yamamura",
+    "name": "山村 達也",
+    "aliases": [
+      "山村達也",
+      "ヤマムー"
+    ],
+    "bio": "『YAMATARO FARMの福利厚生』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "gori-doudoumeguri",
+    "name": "ごり",
+    "aliases": [],
+    "bio": "『堂々巡り』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/goriemon89"
+    }
+  },
+  {
+    "id": "shu-sakamoto",
+    "name": "シュウ",
+    "aliases": [],
+    "bio": "『シュウの放すラジオ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/sakashushu"
+    }
+  },
+  {
+    "id": "aiko-manimani",
+    "name": "あいこ",
+    "aliases": [],
+    "bio": "『あいこのまにまに日記』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "rajikasewo",
+    "name": "らじかせを",
+    "aliases": [],
+    "bio": "ポッドキャスト『らじかせおじさんの時間だよ』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "ryo-takibikai",
+    "name": "梁",
+    "aliases": [],
+    "bio": "『金曜日の焚火会』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "nakatomi-takibikai",
+    "name": "中富",
+    "aliases": [],
+    "bio": "『金曜日の焚火会』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "kendea-talk-host",
+    "name": "kendea",
+    "aliases": [],
+    "bio": "『kendea_talk』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "furuta-oida",
+    "name": "ふるた",
+    "aliases": [],
+    "bio": "ポッドキャスト『Oida Bread Lab』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "senchan-senzaiichigu",
+    "name": "せんちゃん",
+    "aliases": [],
+    "bio": "『千載一遇のラジオ』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "tomoki-minseka",
+    "name": "トモキ",
+    "aliases": [],
+    "bio": "『ミンセカ‼︎みんなの世界史‼︎』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "dama-shogi",
+    "name": "だま",
+    "aliases": [],
+    "bio": "『将棋がしたい』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "miso-aoyagi",
+    "name": "miso",
+    "aliases": [],
+    "bio": "『青柳貴哉を推す番組(ミンセカとクソお父さんも)』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "banana-kawa",
+    "name": "バナナ",
+    "aliases": [],
+    "bio": "ポッドキャスト『バナナの皮ラジオ』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "tsukasa-apokari",
+    "name": "つかさ",
+    "aliases": [],
+    "bio": "建築事務所勤務・翻訳者・編集者。『アポカリ』『ラジオ屋さんごっこ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/t_tanimoto"
+    }
+  },
+  {
+    "id": "maticlog",
+    "name": "メチクロ",
+    "aliases": [
+      "maticlog"
+    ],
+    "bio": "造形家・グラフィックデザイナー・株式会社雑談代表・元JAPAN PODCAST AWARDS製作総指揮。『アポカリ』『LAUNDRY 4:00AM』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/maticlog"
+    }
+  },
+  {
+    "id": "nozanoza-dajare",
+    "name": "のざのざ",
+    "aliases": [],
+    "bio": "『新日本駄洒落協会』理事、『シャチコパス 〜プロ社畜とサイコパスの部屋〜』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/nozanozanomizo"
+    }
+  },
+  {
+    "id": "yuki-uemizu",
+    "name": "上水 優輝",
+    "aliases": [
+      "上水優輝"
+    ],
+    "bio": "『新日本駄洒落協会』事務局長、『シャチコパス』『どうせ死ぬ三人』『存在としての公園』『めいめい』『21世紀の食いしん坊』『討論カフェ』『ディストピアちゃんねる』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/y_uemizu"
+    }
+  },
+  {
+    "id": "valknee",
+    "name": "valknee",
+    "aliases": [
+      "バルニー"
+    ],
+    "bio": "ラッパー。『ラジオ屋さんごっこ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/valknee"
+    }
+  },
+  {
+    "id": "riiko-radioya",
+    "name": "リー子",
+    "aliases": [],
+    "bio": "アートディレクター。『ラジオ屋さんごっこ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/riiiko_radioya"
+    }
+  },
+  {
+    "id": "punipunidenki",
+    "name": "ぷにぷに電機",
+    "aliases": [
+      "ぷに電"
+    ],
+    "bio": "シンガーソングライター・音楽プロデューサー。『LAUNDRY 4:00AM』『ぷにぷに電機のはたらくオンガク powered by KENDRIX / JASRAC』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/puniden"
+    }
+  },
+  {
+    "id": "imu-douse",
+    "name": "imu",
+    "aliases": [],
+    "bio": "『どうせ死ぬ三人』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "masa-shachikopath",
+    "name": "マサ",
+    "aliases": [],
+    "bio": "『シャチコパス 〜プロ社畜とサイコパスの部屋〜』アシスタント・パーソナリティ。",
+    "links": {
+      "x": "https://x.com/_masa0901"
+    }
+  },
+  {
+    "id": "kanta-meimei",
+    "name": "カンタ",
+    "aliases": [],
+    "bio": "『めいめい』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/kantakinoshita"
+    }
+  },
+  {
+    "id": "sasayan-kuishinbo",
+    "name": "ささやん",
+    "aliases": [],
+    "bio": "『21世紀の食いしん坊』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "nozomi-toron",
+    "name": "のぞみ",
+    "aliases": [],
+    "bio": "『討論カフェ』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "yun-toron",
+    "name": "ゆん",
+    "aliases": [],
+    "bio": "『討論カフェ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/VgsZ6"
+    }
+  },
+  {
+    "id": "kenzo-dystopia",
+    "name": "けんぞー",
+    "aliases": [],
+    "bio": "『ディストピアちゃんねる』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/kenzo_dystopia"
+    }
+  },
+  {
+    "id": "rakka-dystopia",
+    "name": "ラッカ",
+    "aliases": [],
+    "bio": "『ディストピアちゃんねる』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/rakka1007"
+    }
+  },
+  {
+    "id": "george-sleepover",
+    "name": "ジョージ",
+    "aliases": [],
+    "bio": "『sleepover radio // スリープオーバー・ラジオ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/jo2geor2"
+    }
+  },
+  {
+    "id": "seshimo-sleepover",
+    "name": "せしも",
+    "aliases": [],
+    "bio": "編集者。『sleepover radio // スリープオーバー・ラジオ』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/seshiapple"
+    }
+  },
+  {
+    "id": "kenta-suzuki-firstthing",
+    "name": "鈴木 健太",
+    "aliases": [
+      "鈴木健太",
+      "Kenta Suzuki"
+    ],
+    "bio": "映像作家・クリエイティブディレクター。「Firstthing」代表。J-WAVE『FIRSTTHING』ナビゲーター。",
+    "links": {}
+  },
+  {
+    "id": "shinya-takano",
+    "name": "タカノ シンヤ",
+    "aliases": [
+      "タカノシンヤ"
+    ],
+    "bio": "音楽家・広告クリエイター（Frasco）。J-WAVE『GRAND MARQUEE』『NiEW EDITION from GRAND MARQUEE』ナビゲーター。",
+    "links": {
+      "x": "https://x.com/Shinshin_Frasco"
+    }
+  },
+  {
+    "id": "celeina-ann",
+    "name": "Celeina Ann",
+    "aliases": [
+      "セレイナ・アン",
+      "セレイナアン"
+    ],
+    "bio": "シンガーソングライター。J-WAVE『GRAND MARQUEE』『NiEW EDITION from GRAND MARQUEE』ナビゲーター。",
+    "links": {
+      "x": "https://x.com/celeinaann"
+    }
+  },
+  {
+    "id": "nowledge",
+    "name": "NowLedge",
+    "aliases": [
+      "SAWANO"
+    ],
+    "bio": "ラッパー（現SAWANO）。『NowLedgeのナレディオ！』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "shiho-watanabe",
+    "name": "渡辺 志保",
+    "aliases": [
+      "渡辺志保"
+    ],
+    "bio": "音楽ライター・ラジオパーソナリティ。『渡辺志保のヒップホップ茶話会』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "yui-kanno",
+    "name": "菅野 結以",
+    "aliases": [
+      "菅野結以"
+    ],
+    "bio": "モデル・タレント・ラジオパーソナリティ。TOKYO FM『RADIO DRAGON -NEXT-』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/Yuikanno"
+    }
+  },
+  {
+    "id": "nanae-natsudaidai",
+    "name": "Nanae",
+    "aliases": [],
+    "bio": "ユニット「Natsudaidai」トラックメーカー。『なつだいだいプレゼンツ Nanaeは今日もヨフカシ！』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "takumi-fujita",
+    "name": "藤田 琢己",
+    "aliases": [
+      "藤田琢己"
+    ],
+    "bio": "ラジオDJ・ナレーター。『TOKYO REAL-EYES PODCAST (トーキョーリアライズ)』ナビゲーター。",
+    "links": {
+      "x": "https://x.com/takme520"
+    }
+  },
+  {
+    "id": "q-san-gomiradio",
+    "name": "Qさん。",
+    "aliases": [],
+    "bio": "「存在としての公園」関連の活動に参加し、上水優輝と共にポッドキャスト『ごみらじお。』でゴミ拾いをしながら雑談トークを配信。",
+    "links": {}
+  },
+  {
+    "id": "tomu-kawada",
+    "name": "川田 十夢",
+    "aliases": [
+      "川田十夢",
+      "AR三兄弟"
+    ],
+    "bio": "開発者・開発ユニット「AR三兄弟」長男。J-WAVE『INNOVATION WORLD』のナビゲーターとしてイノベーターとの対談番組を担当。",
+    "links": {
+      "x": "https://x.com/cmrr_xxx"
+    }
+  },
+  {
+    "id": "yuki-harada-design",
+    "name": "原田 優輝",
+    "aliases": [
+      "原田優輝"
+    ],
+    "bio": "編集者・ライター。株式会社カンバセーションズ代表、「Qonversations」主宰。山田泰巨と共にポッドキャスト『デザインの手前』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "yoshinao-yamada",
+    "name": "山田 泰巨",
+    "aliases": [
+      "山田泰巨"
+    ],
+    "bio": "フリーランス編集者・ライター。『商店建築』『Pen』編集部を経て建築・デザイン・アート領域で執筆し、原田優輝と共に『デザインの手前』パーソナリティを担当。",
+    "links": {}
+  },
+  {
+    "id": "mico-33club",
+    "name": "MICO",
+    "aliases": [
+      "SHE IS SUMMER"
+    ],
+    "bio": "アクセサリーブランド「33club」デザイナー／ディレクター、シンガーソングライター。元「ふぇのたす」ボーカル、ソロプロジェクト「SHE IS SUMMER」での活動を経て、『33 interview club』でインタビュアーを担当。",
+    "links": {
+      "x": "https://x.com/mico_sis"
+    }
+  },
+  {
+    "id": "daniel-takeda",
+    "name": "竹田 ダニエル",
+    "aliases": [
+      "竹田ダニエル"
+    ],
+    "bio": "カリフォルニア拠点のライター・著述家。Z世代や日米のカルチャー・社会問題を発信し、長井優希乃とJ-WAVE Podcast『OKOTOBADESUGA』に出演。",
+    "links": {
+      "x": "https://x.com/daniel_takedaa"
+    }
+  },
+  {
+    "id": "yukino-nagai",
+    "name": "長井 優希乃",
+    "aliases": [
+      "長井優希乃"
+    ],
+    "bio": "J-WAVEラジオナビゲーター、エッセイスト、ヘナ・アーティスト。竹田ダニエルと共にポッドキャスト『OKOTOBADESUGA』のパーソナリティを務める。",
+    "links": {}
+  },
+  {
+    "id": "miyu-otani",
+    "name": "小谷 実由",
+    "aliases": [
+      "小谷実由",
+      "おみゆ"
+    ],
+    "bio": "モデル・文筆家。「おみゆ」の愛称でファッション誌やエッセイ執筆で活躍し、J-WAVE Podcast『おみゆの好き蒐集倶楽部』のナビゲーターを担当。",
+    "links": {}
+  },
+  {
+    "id": "shotaro-tsuda",
+    "name": "津田 昌太朗",
+    "aliases": [
+      "津田昌太朗"
+    ],
+    "bio": "音楽フェス情報サイト「Festival Life」編集長・フェスジャーナリスト。『Festival Junkie Podcast』を通じて国内外の音楽フェス情報を発信。",
+    "links": {
+      "x": "https://x.com/tsuda_shotaro"
+    }
+  },
+  {
+    "id": "skytopia",
+    "name": "SKYTOPIA",
+    "aliases": [],
+    "bio": "サウンドプロデューサー。音楽情報をゲストと発信するポッドキャスト『RADIOTOPIA』および『BeatPixel』などを配信。",
+    "links": {
+      "x": "https://x.com/skytopia_music"
+    }
+  },
+  {
+    "id": "ery-noumiso",
+    "name": "ery",
+    "aliases": [
+      "Eryyy",
+      "Erika Toike"
+    ],
+    "bio": "イラストレーター・デザイナー・音楽家。雑談と図解イラストを連動させた個人番組『eryののうみそヘブンRADIO』を配信。",
+    "links": {}
+  },
+  {
+    "id": "studio-sota-base",
+    "name": "STUDIO SO-TA BASE",
+    "aliases": [
+      "スタジオソータベース"
+    ],
+    "bio": "玩具メーカー・スタジオソータが下北沢に構えるオープンメディアスタジオ兼旗艦店。『SHIMOKITA TALK BASE／下北トークベース』を制作・配信。",
+    "links": {}
+  },
+  {
+    "id": "akkee-yappari",
+    "name": "AKKEE",
+    "aliases": [
+      "Akkee",
+      "上神彰子"
+    ],
+    "bio": "ヒップホップ専門ウェブメディア「YAPPARI HIPHOP」主宰・ライター。『YAPPARI HIPHOP Presents Akkee’s Small Talk』を配信。",
+    "links": {}
+  },
+  {
+    "id": "mpc-okada",
+    "name": "MPC okada",
+    "aliases": [
+      "岡田光生",
+      "koki okada"
+    ],
+    "bio": "バンド「Ochunism」のMPCプレイヤー・トラックメイカー。ソロ番組『MPC okadaのPADCAST』で楽曲制作の裏側や音楽トークを配信。",
+    "links": {}
+  },
+  {
+    "id": "taka-dmr",
+    "name": "タカ",
+    "aliases": [],
+    "bio": "事業会社のデザイン組織推進に関わるデザイナー。タイスケと共にポッドキャスト『Design Morning Radio』のMCを務める。",
+    "links": {}
+  },
+  {
+    "id": "taisuke-dmr",
+    "name": "タイスケ",
+    "aliases": [
+      "タイスケ_DMR"
+    ],
+    "bio": "UI/UXデザイナー・デザインストラテジスト。インハウスやスタートアップ支援に携わりながら、タカと共に『Design Morning Radio』のMCを務める。",
+    "links": {}
+  },
+  {
+    "id": "nmt-neutral",
+    "name": "NMT inc.",
+    "aliases": [
+      "ニュートラルマネジメント"
+    ],
+    "bio": "モデル事務所「ニュートラルマネジメント」。所属モデルらが出演する番組『RADIO NEUTRAL』をプロデュース・配信。",
+    "links": {}
+  },
+  {
+    "id": "rei-nagai",
+    "name": "永井 玲衣",
+    "aliases": [
+      "永井玲衣"
+    ],
+    "bio": "哲学者・作家。学校や美術館等で「哲学対話」を主催し、J-WAVE『Wナガイと哲学対話』を長井優希乃と担当。著書『水中の哲学者たち』など。",
+    "links": {
+      "x": "https://x.com/nagainagainagai"
+    }
+  },
+  {
+    "id": "taki-beatpixel",
+    "name": "Taki",
+    "aliases": [
+      "takizawave",
+      "滝沢将也"
+    ],
+    "bio": "プロダクトデザイナー・情報アーキテクト（滝沢将也）。SKYTOPIAと共に音楽×テクノロジー番組『BeatPixel』を担当。",
+    "links": {
+      "x": "https://x.com/takizawave"
+    }
+  },
+  {
+    "id": "tesuta-insight",
+    "name": "テスタ",
+    "aliases": [],
+    "bio": "個人投資家。J-WAVEとラジオNIKKEIによるビジネス座談会ポッドキャスト『THE INSIGHT』に川田十夢・DJ Nobbyと共に出演。",
+    "links": {
+      "x": "https://x.com/tesuta001"
+    }
+  },
+  {
+    "id": "dj-nobby",
+    "name": "DJ Nobby",
+    "aliases": [],
+    "bio": "ラジオDJ・金融専門家・経済キャスター。『THE INSIGHT～テスタ・川田十夢・DJ Nobbyのビジネス座談会～』などに出演。",
+    "links": {
+      "x": "https://x.com/787nobby"
+    }
+  },
+  {
+    "id": "mitsuyo-demura",
+    "name": "出村 光世",
+    "aliases": [
+      "出村光世"
+    ],
+    "bio": "クリエイティブ集団「Konel」代表・知財図鑑代表。ビデオポッドキャスト『発明前夜』（旧：Project Design Room）パーソナリティ。",
+    "links": {
+      "x": "https://x.com/dem_yeah"
+    }
+  },
+  {
+    "id": "kuruma-takahira",
+    "name": "髙比良 くるま",
+    "aliases": [
+      "髙比良くるま",
+      "高比良くるま",
+      "令和ロマンくるま",
+      "令和ロマン くるま"
+    ],
+    "bio": "お笑いコンビ「令和ロマン」のボケ担当。ビジネスカルチャー番組『3003 -サンゼロゼロサン-』メインMC。",
+    "links": {
+      "x": "https://x.com/kuruma_takahira"
+    }
+  },
+  {
+    "id": "haru-sakadachi",
+    "name": "haru.",
+    "aliases": [],
+    "bio": "インディペンデント雑誌『HIGH(er)magazine』編集長、株式会社HUG代表・クリエイティブディレクター。ORBIS IS『月曜、朝のさかだち』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "hiroshi-doiji",
+    "name": "土井地 博",
+    "aliases": [
+      "土井地博"
+    ],
+    "bio": "株式会社ビームス執行役員・コミュニケーションディレクター、BE AT TOKYO代表。『BEAMS TOKYO CULTURE STORY Podcast』パーソナリティ。",
+    "links": {}
+  },
+  {
+    "id": "tomy-kuraiyado",
+    "name": "tomy",
+    "aliases": [
+      "望月智久",
+      "TOMY PINKMAN"
+    ],
+    "bio": "フリーライター・編集者（望月智久）。カルチャーブログ「HOTELRAFFLESIA」および雑談ポッドキャスト『暗イ宿ノ談話室』メンバー。",
+    "links": {}
+  },
+  {
+    "id": "toshihide-murata",
+    "name": "村田 俊英",
+    "aliases": [
+      "村田俊英"
+    ],
+    "bio": "プロダクトデザイナー（DESIGN MENTOR PRO代表）。竹尾梓と共にポッドキャスト『のうきんデザイン ラジオ』のMCを務める。",
+    "links": {
+      "x": "https://x.com/kookaking"
+    }
+  },
+  {
+    "id": "azusa-takeo",
+    "name": "竹尾 梓",
+    "aliases": [
+      "竹尾梓"
+    ],
+    "bio": "デザイナー。村田俊英と共にポッドキャスト『のうきんデザイン ラジオ』のMCを務める。",
+    "links": {
+      "x": "https://x.com/azutko"
+    }
+  },
+  {
+    "id": "ayami-muto",
+    "name": "武藤 彩未",
+    "aliases": [
+      "武藤彩未"
+    ],
+    "bio": "歌手・タレント。80年代ソングや松本隆作品の魅力を語るポッドキャスト『武藤彩未が語る80年代ソング』パーソナリティ。",
+    "links": {
+      "x": "https://x.com/_mutoayami_"
+    }
+  },
+  {
+    "id": "tatsuya-shimoji",
+    "name": "下地 達也",
+    "aliases": [
+      "下地達也"
+    ],
+    "bio": "朝日新聞ポッドキャスト（朝ポキ）のMC・音源編集を担当。『カガクをヒラク』MC。",
+    "links": {}
+  },
+  {
+    "id": "tetsuya-ishikura",
+    "name": "石倉 徹也",
+    "aliases": [
+      "石倉徹也"
+    ],
+    "bio": "朝日新聞の科学記者。『カガクをヒラク』ナビゲーター。宇宙・天文、物理、数学（ABC予想など）を取材。",
+    "links": {
+      "x": "https://x.com/i_tetsuya137"
+    }
+  },
+  {
+    "id": "keiko-yasuda",
+    "name": "安田 桂子",
+    "aliases": [
+      "安田桂子"
+    ],
+    "bio": "朝日新聞の記者・ポッドキャスター。『こどもそうだんしつ』MC。",
+    "links": {}
   }
 ]

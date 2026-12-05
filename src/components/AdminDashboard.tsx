@@ -35,17 +35,19 @@ type PodcastFilter =
   | 'all'
   | 'isolated'
   | 'placeholder'
-  | 'missing-x'
+  | 'missing-spotify'
+  | 'missing-apple'
+  | 'missing-pocketcasts'
   | 'missing-pody'
-  | 'missing-pocketcasts';
+  | 'missing-x';
 
 type PodcastSortKey =
   | 'title'
   | 'lastCrawledAt'
   | 'mainHostCount'
   | 'connectedPodcastCount'
-  | 'incomingGuestEpisodeCount'
-  | 'outgoingGuestEpisodeCount'
+  | 'incomingGuestPodcastCount'
+  | 'outgoingGuestPodcastCount'
   | 'linkCount';
 
 type PodcasterFilter =
@@ -60,7 +62,7 @@ type PodcasterFilter =
 type PodcasterSortKey =
   | 'name'
   | 'mainPodcastCount'
-  | 'guestEpisodeCount'
+  | 'guestPodcastCount'
   | 'coStarCount';
 
 export const AdminDashboard: React.FC<AdminDashboardProps> = ({
@@ -96,10 +98,12 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
     const filtered = podcastRows.filter((row) => {
       if (podcastFilter === 'isolated' && !row.isIsolated) return false;
       if (podcastFilter === 'placeholder' && !row.hasPlaceholderHost) return false;
-      if (podcastFilter === 'missing-x' && row.podcast.links.x) return false;
-      if (podcastFilter === 'missing-pody' && row.podcast.links.pody) return false;
+      if (podcastFilter === 'missing-spotify' && row.podcast.links.spotify) return false;
+      if (podcastFilter === 'missing-apple' && row.podcast.links.applePodcasts) return false;
       if (podcastFilter === 'missing-pocketcasts' && row.podcast.links.pocketCasts)
         return false;
+      if (podcastFilter === 'missing-pody' && row.podcast.links.pody) return false;
+      if (podcastFilter === 'missing-x' && row.podcast.links.x) return false;
 
       if (!normalizedQuery) return true;
       const hostText = [...row.mainHosts, ...row.formerHosts]
@@ -129,11 +133,11 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
         case 'connectedPodcastCount':
           cmp = a.connectedPodcastCount - b.connectedPodcastCount;
           break;
-        case 'incomingGuestEpisodeCount':
-          cmp = a.incomingGuestEpisodeCount - b.incomingGuestEpisodeCount;
+        case 'incomingGuestPodcastCount':
+          cmp = a.incomingGuestPodcastCount - b.incomingGuestPodcastCount;
           break;
-        case 'outgoingGuestEpisodeCount':
-          cmp = a.outgoingGuestEpisodeCount - b.outgoingGuestEpisodeCount;
+        case 'outgoingGuestPodcastCount':
+          cmp = a.outgoingGuestPodcastCount - b.outgoingGuestPodcastCount;
           break;
         case 'linkCount':
           cmp = a.linkCount - b.linkCount;
@@ -180,8 +184,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
         case 'mainPodcastCount':
           cmp = a.mainPodcastCount - b.mainPodcastCount;
           break;
-        case 'guestEpisodeCount':
-          cmp = a.guestEpisodeCount - b.guestEpisodeCount;
+        case 'guestPodcastCount':
+          cmp = a.guestPodcastCount - b.guestPodcastCount;
           break;
         case 'coStarCount':
           cmp = a.coStarCount - b.coStarCount;
@@ -295,7 +299,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 {summary.totalPodcasters}
               </div>
               <div className="tabular-nums theme-text-muted mt-1 text-[11px]">
-                MC: {summary.hostedPodcasterCount}（元MC専任 {summary.formerOnlyPodcasterCount}）/ 客演のみ: {summary.guestOnlyPodcasterCount}
+                MC: {summary.hostedPodcasterCount}（元MC専任 {summary.formerOnlyPodcasterCount}）/ ゲスト出演のみ: {summary.guestOnlyPodcasterCount}
               </div>
             </div>
 
@@ -343,22 +347,39 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 外部リンク充足率
               </div>
               <div className="tabular-nums mt-1.5 space-y-0.5 text-[11px]">
-                <div className="flex justify-between">
-                  <span>Spotify / Apple</span>
+                <div className="flex justify-between gap-2">
+                  <span>Spotify</span>
                   <span className="font-semibold">
-                    {summary.linkCoverage.spotify} / {summary.linkCoverage.applePodcasts}
+                    {summary.linkCoverage.spotify} ({pct(summary.linkCoverage.spotify, summary.totalPodcasts)})
                   </span>
                 </div>
-                <div className="flex justify-between">
-                  <span>Pocket Casts / Pody</span>
+                <div className="flex justify-between gap-2">
+                  <span>Apple</span>
                   <span className="font-semibold">
-                    {summary.linkCoverage.pocketCasts} / {summary.linkCoverage.pody}
+                    {summary.linkCoverage.applePodcasts} ({pct(summary.linkCoverage.applePodcasts, summary.totalPodcasts)})
                   </span>
                 </div>
-                <div className="flex justify-between">
-                  <span>番組X / 人物X</span>
+                <div className="flex justify-between gap-2">
+                  <span>Pocket Casts</span>
                   <span className="font-semibold">
-                    {summary.linkCoverage.x} ({pct(summary.linkCoverage.x, summary.totalPodcasts)}) /{' '}
+                    {summary.linkCoverage.pocketCasts} ({pct(summary.linkCoverage.pocketCasts, summary.totalPodcasts)})
+                  </span>
+                </div>
+                <div className="flex justify-between gap-2">
+                  <span>Pody</span>
+                  <span className="font-semibold">
+                    {summary.linkCoverage.pody} ({pct(summary.linkCoverage.pody, summary.totalPodcasts)})
+                  </span>
+                </div>
+                <div className="flex justify-between gap-2">
+                  <span>番組X</span>
+                  <span className="font-semibold">
+                    {summary.linkCoverage.x} ({pct(summary.linkCoverage.x, summary.totalPodcasts)})
+                  </span>
+                </div>
+                <div className="flex justify-between gap-2">
+                  <span>人物X</span>
+                  <span className="font-semibold">
                     {summary.linkCoverage.podcasterX} ({pct(summary.linkCoverage.podcasterX, summary.totalPodcasters)})
                   </span>
                 </div>
@@ -452,16 +473,24 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       `仮置きホスト (${podcastRows.filter((r) => r.hasPlaceholderHost).length})`,
                     ],
                     [
-                      'missing-x',
-                      `公式X未設定 (${summary.totalPodcasts - summary.linkCoverage.x})`,
+                      'missing-spotify',
+                      `Spotify未設定 (${summary.totalPodcasts - summary.linkCoverage.spotify})`,
+                    ],
+                    [
+                      'missing-apple',
+                      `Apple未設定 (${summary.totalPodcasts - summary.linkCoverage.applePodcasts})`,
+                    ],
+                    [
+                      'missing-pocketcasts',
+                      `Pocket Casts未設定 (${summary.totalPodcasts - summary.linkCoverage.pocketCasts})`,
                     ],
                     [
                       'missing-pody',
                       `Pody未設定 (${summary.totalPodcasts - summary.linkCoverage.pody})`,
                     ],
                     [
-                      'missing-pocketcasts',
-                      `Pocket Casts未設定 (${summary.totalPodcasts - summary.linkCoverage.pocketCasts})`,
+                      'missing-x',
+                      `公式X未設定 (${summary.totalPodcasts - summary.linkCoverage.x})`,
                     ],
                   ] as const
                 ).map(([key, label]) => (
@@ -598,10 +627,10 @@ const PodcastTable: React.FC<PodcastTableProps> = ({
             {sortLabel('connectedPodcastCount', 'つながり番組数')}
           </th>
           <th className="px-3 py-2.5 text-right">
-            {sortLabel('incomingGuestEpisodeCount', 'ゲスト招致回')}
+            {sortLabel('incomingGuestPodcastCount', 'ゲスト招致番組数')}
           </th>
           <th className="px-3 py-2.5 text-right">
-            {sortLabel('outgoingGuestEpisodeCount', 'MC他番組客演回')}
+            {sortLabel('outgoingGuestPodcastCount', 'MC他番組ゲスト出演数')}
           </th>
           <th className="px-3 py-2.5">{sortLabel('lastCrawledAt', '最終クロール日')}</th>
           <th className="px-3 py-2.5">{sortLabel('linkCount', '外部リンク')}</th>
@@ -675,16 +704,16 @@ const PodcastTable: React.FC<PodcastTableProps> = ({
                 {row.connectedPodcastCount}番組
               </div>
               <div className="theme-text-muted text-[10px]">
-                兼任 {row.regularConnectedCount} / 客演 {row.guestConnectedCount}
+                兼任 {row.regularConnectedCount} / ゲスト出演 {row.guestConnectedCount}
               </div>
             </td>
 
             <td className="tabular-nums px-3 py-2.5 text-right font-semibold">
-              {row.incomingGuestEpisodeCount}回
+              {row.incomingGuestPodcastCount}番組
             </td>
 
             <td className="tabular-nums px-3 py-2.5 text-right font-semibold">
-              {row.outgoingGuestEpisodeCount}回
+              {row.outgoingGuestPodcastCount}番組
             </td>
 
             <td className="tabular-nums px-3 py-2.5">
@@ -769,7 +798,7 @@ const PodcasterTable: React.FC<PodcasterTableProps> = ({
           <th className="px-3 py-2.5">区分</th>
           <th className="px-3 py-2.5">{sortLabel('mainPodcastCount', 'メイン番組')}</th>
           <th className="px-3 py-2.5 text-right">
-            {sortLabel('guestEpisodeCount', 'ゲスト出演回')}
+            {sortLabel('guestPodcastCount', 'ゲスト出演ポッドキャスト数')}
           </th>
           <th className="px-3 py-2.5 text-right">
             {sortLabel('coStarCount', '共演者数')}
@@ -849,7 +878,7 @@ const PodcasterTable: React.FC<PodcasterTableProps> = ({
             </td>
 
             <td className="tabular-nums px-3 py-2.5 text-right font-semibold text-amber-600 [data-theme='dark']_&:text-amber-400">
-              {row.guestEpisodeCount}回
+              {row.guestPodcastCount}番組
             </td>
 
             <td className="tabular-nums px-3 py-2.5 text-right">
@@ -857,7 +886,7 @@ const PodcasterTable: React.FC<PodcasterTableProps> = ({
                 {row.coStarCount}名
               </div>
               <div className="theme-text-muted text-[10px]">
-                同番組 {row.regularCoStarCount} / 客演 {row.guestCoStarCount}
+                同番組 {row.regularCoStarCount} / ゲスト出演 {row.guestCoStarCount}
               </div>
             </td>
 

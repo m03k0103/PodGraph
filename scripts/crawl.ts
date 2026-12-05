@@ -27,6 +27,7 @@ import {
   saveData,
   saveSession,
   similarity,
+  spotifyEmbedShowTitle,
   spotifyEpisodeId,
   spotifyOembedTitle,
   toJstDate,
@@ -138,6 +139,7 @@ async function cmdShowMeta(args: string[]): Promise<void> {
       ...(await pocketCastsUrl(appleId).then((u) => (u ? { pocketCasts: u } : {}))),
       ...(pody[0] ? { pody: pody[0].url } : {}),
     },
+    lastCrawledAt: null,
   };
   out(`artist: ${show.artistName}`);
   out(`feed:   ${show.feedUrl ?? '-'}`);
@@ -211,7 +213,7 @@ async function cmdScan(args: string[]): Promise<void> {
         if (conf === 'high') high++;
       }
     }
-    if (!filterPersonIds && !session.crawled.includes(id)) session.crawled.push(id);
+    if (!filterPersonIds && !session.scanned.includes(id)) session.scanned.push(id);
     out(`${id}: RSS ${items.length}件 → 新規候補 ${added}件（自動承認 high ${high} / 要確認 ${added - high}）`);
   }
   saveSession(session);
@@ -229,6 +231,7 @@ async function cmdReverse(args: string[]): Promise<void> {
       out(`${personId}: 未登録`);
       continue;
     }
+    if (!session.reversedPeople.includes(personId)) session.reversedPeople.push(personId);
     const index = buildTermIndex([person], rules);
     const terms = [person.name, ...(person.aliases ?? [])].filter((t) => norm(t).length >= 3);
     const hostedApple = new Set(
@@ -420,7 +423,50 @@ function makeEpisodeId(data: Dataset, used: Set<string>, c: SessionCandidate): s
   return id;
 }
 
-/** apply [--dry-run]: 承認済み候補を episodes.json に反映し、scan した番組の lastCrawledAt を更新 */
+/** mark-crawled <podcastId...> --verified [--force]: 3点セット確認済み番組のみ lastCrawledAt 更新対象に登録 */
+function cmdMarkCrawled(args: string[]): void {
+  const verified = args.includes('--verified');
+  const force = args.includes('--force');
+  const ids = args.filter((a) => !a.startsWith('--'));
+  if (!verified || ids.length === 0) {
+    throw new Error(
+      '使い方: mark-crawled <podcastId...> --verified [--force]\n' +
+        '  以下3点をすべて確認した番組のみ指定してください:\n' +
+        '  1) そのポッドキャストのポッドキャスターが他のポッドキャストを運営している確認\n' +
+        '  2) そのポッドキャストのポッドキャスターのゲスト出演したほかのポッドキャストの確認\n' +
+        '  3) そのポッドキャストに他のポッドキャストのポッドキャスターがゲスト出演したエピソードの確認'
+    );
+  }
+  const data = loadData();
+  const session = loadSession();
+  const problems: string[] = [];
+  for (const id of ids) {
+    const show = data.podcasts.find((p) => p.id === id);
+    if (!show) {
+      problems.push(`${id}: 未登録の podcastId`);
+      continue;
+    }
+    if (!force) {
+      const missing: string[] = [];
+      if (!session.scanned.includes(id)) missing.push('scan 未実施');
+      const unreversed = show.hostIds.filter((h) => !session.reversedPeople.includes(h));
+      if (unreversed.length > 0) missing.push(`reverse 未実施 (${unreversed.join(',')})`);
+      if (missing.length > 0) {
+        problems.push(`${id}: ${missing.join(' / ')}（非RSS番組や別セッションで確認済みの場合は --force）`);
+      }
+    }
+  }
+  if (problems.length > 0) {
+    throw new Error(`mark-crawled 検証エラー:\n  ${problems.join('\n  ')}`);
+  }
+  for (const id of ids) {
+    if (!session.crawlCompleted.includes(id)) session.crawlCompleted.push(id);
+  }
+  saveSession(session);
+  out(`crawlCompleted 登録: ${ids.join(', ')}（apply 実行時に lastCrawledAt を更新します）`);
+}
+
+/** apply [--dry-run]: 承認済み候補を episodes.json に反映（mark-crawled 指定番組のみ lastCrawledAt を更新） */
 function cmdApply(args: string[]): void {
   const dryRun = args.includes('--dry-run');
   const data = loadData();
@@ -453,24 +499,64 @@ function cmdApply(args: string[]): void {
     if (!dryRun) data.episodes.push(ep);
   }
   const crawledDate = today();
-  for (const id of session.crawled) {
+  const completedIds = session.crawlCompleted.filter((id) => data.podcasts.some((x) => x.id === id));
+  for (const id of completedIds) {
     const p = data.podcasts.find((x) => x.id === id);
     if (p && !dryRun) p.lastCrawledAt = crawledDate;
   }
   for (const ep of added) out(`+ ${ep.id}  ${ep.publishedAt}  [${ep.guestIds.join(',')}]  ${truncate(ep.title, 50)}`);
   for (const s of skipped) out(`skip ${s}`);
-  out(`${dryRun ? '[dry-run] ' : ''}追加 ${added.length}件 / lastCrawledAt=${crawledDate}: ${session.crawled.join(',') || '-'}`);
+  out(
+    `${dryRun ? '[dry-run] ' : ''}追加 ${added.length}件 / ${
+      completedIds.length > 0 ? `lastCrawledAt=${crawledDate}: ${completedIds.join(',')}` : 'lastCrawledAt 更新なし'
+    }`
+  );
   if (dryRun) return;
   saveData(data);
   const appliedKeys = new Set(added.map((e) => candidateKey(e.podcastId, e.title, e.publishedAt)));
   session.candidates = session.candidates.filter((c) => !appliedKeys.has(c.key) && c.status !== 'rejected');
-  session.crawled = [];
+  session.crawlCompleted = [];
   saveSession(session);
   out('次: npm test');
 }
 
+/** audit-shows [podcastId...]: podcasts.json の Spotify Show URL を embed ページで実在・番組名一致監査 */
+async function cmdAuditShows(args: string[]): Promise<void> {
+  const data = loadData();
+  const targets =
+    args.length > 0 ? data.podcasts.filter((p) => args.includes(p.id)) : data.podcasts;
+  let ok = 0;
+  let mismatch = 0;
+  let missing = 0;
+  for (const p of targets) {
+    const m = p.links.spotify?.match(/^https:\/\/open\.spotify\.com\/show\/([A-Za-z0-9]{22})$/);
+    if (!m) {
+      if (p.links.spotify) out(`BAD_URL  ${p.id} | ${p.links.spotify}`);
+      else missing++;
+      continue;
+    }
+    const actual = await spotifyEmbedShowTitle(m[1]);
+    if (!actual) {
+      out(`404/ERR  ${p.id} | expected="${p.title}" | id=${m[1]}`);
+      mismatch++;
+      continue;
+    }
+    const nx = norm(p.title);
+    const ny = norm(actual);
+    const sim = similarity(p.title, actual);
+    const matched = nx === ny || nx.includes(ny) || ny.includes(nx) || sim >= 0.55;
+    if (matched) {
+      ok++;
+    } else {
+      out(`MISMATCH ${p.id} | sim=${sim.toFixed(2)} | expected="${p.title}" | actual="${actual}" | id=${m[1]}`);
+      mismatch++;
+    }
+  }
+  out(`監査完了: OK ${ok} / 不一致・エラー ${mismatch} / Spotify未設定 ${missing}`);
+}
+
 function cmdReset(): void {
-  saveSession({ candidates: [], newShows: [], crawled: [] });
+  saveSession({ candidates: [], newShows: [], scanned: [], reversedPeople: [], crawlCompleted: [] });
   out('セッションを初期化しました');
 }
 
@@ -487,7 +573,10 @@ function help(): void {
   links                       承認済み候補の Spotify / Apple URL を解決
   set-link <#idx> <url>       Spotify URL を手動登録
   verify                      Spotify URL を oEmbed で照合
-  apply [--dry-run]           episodes.json へ反映・lastCrawledAt 更新
+  audit-shows [podcastId..]   podcasts.json の Spotify Show URL を実在・番組名照合
+  mark-crawled <id..> --verified [--force]
+                              3点セット確認済み番組のみ lastCrawledAt 更新対象に登録
+  apply [--dry-run]           episodes.json へ反映（mark-crawled 指定番組のみ lastCrawledAt 更新）
   reset                       セッション初期化`);
 }
 
@@ -504,6 +593,8 @@ const commands: Record<string, (a: string[]) => unknown> = {
   links: cmdLinks,
   'set-link': cmdSetLink,
   verify: cmdVerify,
+  'audit-shows': cmdAuditShows,
+  'mark-crawled': cmdMarkCrawled,
   apply: cmdApply,
   reset: cmdReset,
 };

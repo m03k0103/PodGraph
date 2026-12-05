@@ -33,6 +33,7 @@ npm run -s crawl -- show-meta <番組名またはAppleID>
 ```
 
 - 新規番組・人物を `src/data/podcasts.json` / `src/data/podcasters.json` に追加する際は、公式 X（`links.x`）と Spotify Show URL（`links.spotify`, `spotifyShowId`）も確認して追記する。
+- 新規番組の初期状態では `"lastCrawledAt": null` を設定し、3 点セット確認前には日付を入れない。
 
 ### Step 2: クロール（番組内ゲストスキャン & MC の逆引き）
 
@@ -95,9 +96,19 @@ npm run -s crawl -- verify
 # dry-run で追加内容を確認
 npm run -s crawl -- apply --dry-run
 
-# episodes.json へ反映 & 対象番組の lastCrawledAt を当日日付に更新
+# （任意）以下 3 点セットをすべて完了した番組のみ lastCrawledAt 更新対象として明示登録
+#   1) MC が他のポッドキャストを運営している確認
+#   2) MC が他のポッドキャストにゲスト出演している確認（reverse）
+#   3) 当該番組に他番組のポッドキャスターがゲスト出演している確認（scan + 未登録対応判断）
+# 1項目でも未確認の場合は実行しない（lastCrawledAt は null のまま維持）
+npm run -s crawl -- mark-crawled <podcastId...> --verified
+
+# episodes.json へ反映（mark-crawled 指定番組のみ lastCrawledAt を当日日付に更新）
 npm run -s crawl -- apply
 
-# 単体テスト（dataIntegrity の回帰ガード含む）と本番ビルドを実行
+# 新規追加・修正した番組の Spotify Show URL が別番組を指していないか embed 照合（必須）
+npm run -s crawl -- audit-shows <podcastId...>
+
+# 単体テスト（dataIntegrity の重複URL・形式・仮置きホスト回帰ガード含む）と本番ビルドを実行
 npm test; if ($LASTEXITCODE -eq 0) { npm run build }
 ```

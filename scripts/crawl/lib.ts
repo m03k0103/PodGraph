@@ -79,12 +79,23 @@ export interface NewShowCandidate {
 export interface Session {
   candidates: SessionCandidate[];
   newShows: NewShowCandidate[];
-  crawled: string[];
+  scanned: string[];
+  reversedPeople: string[];
+  crawlCompleted: string[];
 }
 
 export function loadSession(): Session {
-  if (!fs.existsSync(SESSION_PATH)) return { candidates: [], newShows: [], crawled: [] };
-  return readJson(SESSION_PATH);
+  if (!fs.existsSync(SESSION_PATH)) {
+    return { candidates: [], newShows: [], scanned: [], reversedPeople: [], crawlCompleted: [] };
+  }
+  const raw = readJson<Partial<Session>>(SESSION_PATH);
+  return {
+    candidates: raw.candidates ?? [],
+    newShows: raw.newShows ?? [],
+    scanned: raw.scanned ?? [],
+    reversedPeople: raw.reversedPeople ?? [],
+    crawlCompleted: raw.crawlCompleted ?? [],
+  };
 }
 
 export function saveSession(session: Session): void {
@@ -314,6 +325,25 @@ export async function spotifyOembedTitle(url: string): Promise<string | null> {
       ttlHours: 720,
     });
     return r.title ? decodeEntities(r.title).trim() : null;
+  } catch (e) {
+    if (e instanceof RateLimitError) throw e;
+    return null;
+  }
+}
+
+/** Spotify embed ページから番組の正式タイトルを取得（認証不要・720h キャッシュ） */
+export async function spotifyEmbedShowTitle(showId: string): Promise<string | null> {
+  try {
+    const html = await fetchText(`https://open.spotify.com/embed/show/${showId}`, { ttlHours: 720 });
+    const m = html.match(/<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/);
+    if (!m) return null;
+    const data = JSON.parse(m[1]) as {
+      props?: { pageProps?: { state?: { data?: { entity?: { type?: string; name?: string; subtitle?: string } } } } };
+    };
+    const ent = data.props?.pageProps?.state?.data?.entity;
+    if (!ent) return null;
+    const title = ent.type === 'episode' ? ent.subtitle : ent.name;
+    return title ? decodeEntities(title).trim() : null;
   } catch (e) {
     if (e instanceof RateLimitError) throw e;
     return null;

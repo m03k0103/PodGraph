@@ -110,7 +110,7 @@ function spotifyEpisodeId(url: string | undefined): string | null {
 }
 
 /** 番組名と名前が重なるが、実在の人物・コンビとして正しい登録 */
-const LEGITIMATE_NAME_IN_TITLE_IDS = new Set(['alco-peace']);
+const LEGITIMATE_NAME_IN_TITLE_IDS = new Set(['alco-peace', 'daniel-takeda']);
 
 describe('data quality (crawl regression guards)', () => {
   it('同じ Spotify エピソードが二重登録されていない', () => {
@@ -215,5 +215,76 @@ describe('data quality (crawl regression guards)', () => {
       }
     }
     expect(bad).toEqual([]);
+  });
+
+  it('podcasts.json 内で Spotify / Apple Podcasts / Pocket Casts / Pody の URL・ID が重複していない', () => {
+    const checkUnique = (
+      label: string,
+      extractKey: (p: Podcast) => string | null | undefined
+    ) => {
+      const seen = new Map<string, string>();
+      const dups: string[] = [];
+      for (const show of podcasts) {
+        const key = extractKey(show);
+        if (!key) continue;
+        const prev = seen.get(key);
+        if (prev) dups.push(`${label}:${key} (${prev} / ${show.id})`);
+        else seen.set(key, show.id);
+      }
+      return dups;
+    };
+
+    const duplicates = [
+      ...checkUnique('spotifyShowUrl', (p) => p.links.spotify?.match(/\/show\/([A-Za-z0-9]+)/)?.[1]),
+      ...checkUnique('spotifyShowId', (p) => p.spotifyShowId),
+      ...checkUnique('applePodcastsId', (p) => p.links.applePodcasts?.match(/\/id(\d+)/)?.[1]),
+      ...checkUnique('pocketCasts', (p) => p.links.pocketCasts?.replace(/\?.*$/, '')),
+      ...checkUnique('pody', (p) => p.links.pody?.replace(/\?.*$/, '')),
+    ];
+    expect(duplicates).toEqual([]);
+  });
+
+  it('podcasts.json の links.spotify と spotifyShowId が一致し、正規の URL 形式である', () => {
+    const PLAYLIST_ALLOWED_SHOW_IDS = new Set(['giin-ni-nandemo']);
+    const problems: string[] = [];
+    for (const show of podcasts) {
+      if (show.links.spotify) {
+        if (PLAYLIST_ALLOWED_SHOW_IDS.has(show.id)) {
+          if (!/^https:\/\/open\.spotify\.com\/(show|playlist)\/[A-Za-z0-9]{22}$/.test(show.links.spotify)) {
+            problems.push(`${show.id}: 不正な Spotify URL (${show.links.spotify})`);
+          }
+          continue;
+        }
+        const m = show.links.spotify.match(/^https:\/\/open\.spotify\.com\/show\/([A-Za-z0-9]{22})$/);
+        if (!m) {
+          problems.push(`${show.id}: 不正な Spotify Show URL (${show.links.spotify})`);
+        } else if (show.spotifyShowId !== m[1]) {
+          problems.push(`${show.id}: links.spotify (${m[1]}) と spotifyShowId (${show.spotifyShowId ?? '未設定'}) が不一致`);
+        }
+      } else if (show.spotifyShowId) {
+        problems.push(`${show.id}: spotifyShowId のみ設定され links.spotify が未設定`);
+      }
+    }
+    expect(problems).toEqual([]);
+  });
+
+  it('episodes.json の links.spotify がすべて正規の open.spotify.com/episode/<22文字> 形式である', () => {
+    const bad = episodes
+      .filter((ep) => ep.links.spotify && !/^https:\/\/open\.spotify\.com\/episode\/[A-Za-z0-9]{22}$/.test(ep.links.spotify))
+      .map((ep) => `${ep.id}: ${ep.links.spotify}`);
+    expect(bad).toEqual([]);
+  });
+
+  it('podcasters.json 内で個人 X アカウント (links.x) が複数人物で重複していない', () => {
+    const seen = new Map<string, string>();
+    const dups: string[] = [];
+    for (const person of podcasters) {
+      const x = person.links?.x?.toLowerCase().replace(/\/$/, '');
+      if (!x) continue;
+      const prev = seen.get(x);
+      if (prev) dups.push(`${x} (${prev} / ${person.id})`);
+      else seen.set(x, person.id);
+    }
+    expect(dups).toEqual([]);
   });
 });

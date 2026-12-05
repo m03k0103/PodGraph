@@ -27,7 +27,7 @@ export interface Podcast {
     x?: string;
   };
   spotifyShowId?: string;
-  lastCrawledAt?: string;
+  lastCrawledAt?: string | null;
 }
 
 export interface GuestEpisode {

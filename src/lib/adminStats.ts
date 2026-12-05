@@ -44,6 +44,8 @@ export interface PodcastAdminRow {
   guestConnectedCount: number;
   incomingGuestEpisodeCount: number;
   outgoingGuestEpisodeCount: number;
+  incomingGuestPodcastCount: number;
+  outgoingGuestPodcastCount: number;
   totalRelatedEpisodeCount: number;
   lastCrawledAt: string | null;
   linkCount: number;
@@ -60,6 +62,7 @@ export interface PodcasterAdminRow {
   mainPodcastCount: number;
   formerPodcastCount: number;
   guestEpisodeCount: number;
+  guestPodcastCount: number;
   coStarCount: number;
   regularCoStarCount: number;
   guestCoStarCount: number;
@@ -119,12 +122,17 @@ export function buildAdminDashboardData(
     }
   }
 
-  // 人物ごとのゲスト出演エピソード数
+  // 人物ごとのゲスト出演エピソード数・ゲスト出演ポッドキャスト数（ユニーク番組数）
   const guestEpisodesByPerson = new Map<string, Set<string>>();
-  for (const person of podcasters) guestEpisodesByPerson.set(person.id, new Set());
+  const guestPodcastsByPerson = new Map<string, Set<string>>();
+  for (const person of podcasters) {
+    guestEpisodesByPerson.set(person.id, new Set());
+    guestPodcastsByPerson.set(person.id, new Set());
+  }
   for (const ep of episodes) {
     for (const guestId of ep.guestIds) {
       guestEpisodesByPerson.get(guestId)?.add(ep.id);
+      guestPodcastsByPerson.get(guestId)?.add(ep.podcastId);
     }
   }
 
@@ -201,11 +209,23 @@ export function buildAdminDashboardData(
       .filter((p): p is Podcaster => Boolean(p));
 
     const incomingSet = incomingEpisodesByPodcast.get(podcast.id) ?? new Set<string>();
+    const incomingPodcastSet = new Set<string>();
     const outgoingSet = new Set<string>();
+    const outgoingPodcastSet = new Set<string>();
     for (const ep of episodes) {
-      if (ep.podcastId === podcast.id) continue;
+      if (ep.podcastId === podcast.id) {
+        for (const guestId of ep.guestIds) {
+          for (const guestShow of podcasts) {
+            if (guestShow.id !== podcast.id && guestShow.hostIds.includes(guestId)) {
+              incomingPodcastSet.add(guestShow.id);
+            }
+          }
+        }
+        continue;
+      }
       if (ep.guestIds.some((gId) => podcast.hostIds.includes(gId))) {
         outgoingSet.add(ep.id);
+        outgoingPodcastSet.add(ep.podcastId);
       }
     }
 
@@ -236,6 +256,8 @@ export function buildAdminDashboardData(
       guestConnectedCount,
       incomingGuestEpisodeCount: incomingSet.size,
       outgoingGuestEpisodeCount: outgoingSet.size,
+      incomingGuestPodcastCount: incomingPodcastSet.size,
+      outgoingGuestPodcastCount: outgoingPodcastSet.size,
       totalRelatedEpisodeCount: incomingSet.size + outgoingSet.size,
       lastCrawledAt: podcast.lastCrawledAt ?? null,
       linkCount,
@@ -265,6 +287,7 @@ export function buildAdminDashboardData(
       mainPodcastCount: mainPodcasts.length,
       formerPodcastCount: formerPodcasts.length,
       guestEpisodeCount: guestEpisodesByPerson.get(podcaster.id)?.size ?? 0,
+      guestPodcastCount: guestPodcastsByPerson.get(podcaster.id)?.size ?? 0,
       coStarCount,
       regularCoStarCount: personRegularCoStars.get(podcaster.id)?.size ?? 0,
       guestCoStarCount: personGuestCoStars.get(podcaster.id)?.size ?? 0,
