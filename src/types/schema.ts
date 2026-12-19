@@ -44,12 +44,6 @@ export interface GuestEpisode {
   };
 }
 
-export interface CandidateEpisode extends GuestEpisode {
-  descriptionSnippet?: string;
-  matchedKeywords: string[];
-  approved: boolean;
-}
-
 export interface GraphNode {
   id: string;
   type: GraphMode;

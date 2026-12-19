@@ -78,6 +78,11 @@ export default defineConfig({
           'react-vendor': ['react', 'react-dom'],
           'graph-vendor': ['react-force-graph-2d'],
           icons: ['lucide-react'],
+          'data-catalog': [
+            resolve(__dirname, 'src/data/podcasts.json'),
+            resolve(__dirname, 'src/data/podcasters.json'),
+          ],
+          'data-episodes': [resolve(__dirname, 'src/data/episodes.json')],
         },
       },
     },

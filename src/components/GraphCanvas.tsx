@@ -7,6 +7,7 @@ import ForceGraph2D, {
 import { ZoomIn, ZoomOut, Maximize2 } from 'lucide-react';
 import type { GraphData, GraphLink, GraphMode, GraphNode, ThemeMode } from '../types/schema';
 import { hitTestGraph } from '../lib/hitTest';
+import { buildAdjacencyMap } from '../lib/graphBuilder';
 import {
   drawGraphLink,
   drawGraphNode,
@@ -29,6 +30,8 @@ interface GraphCanvasProps {
 
 type FGNode = NodeObject<GraphNode>;
 type FGLink = LinkObject<GraphNode, GraphLink>;
+
+const EMPTY_NODE_SET = new Set<string>();
 
 export const GraphCanvas: React.FC<GraphCanvasProps> = ({
   mode,
@@ -89,22 +92,16 @@ export const GraphCanvas: React.FC<GraphCanvasProps> = ({
     }
   }, [selectedNodeId, focusTrigger, graphData.nodes]);
 
-  // ハイライト対象の隣接ノード判定
+  // ハイライト対象の隣接ノード判定（隣接リストで O(1) 参照）
+  const adjacencyMap = useMemo(
+    () => buildAdjacencyMap(graphData.links),
+    [graphData.links]
+  );
   const activeNodeId = hoverNodeId ?? selectedNodeId;
   const connectedNodeIds = useMemo(() => {
-    const set = new Set<string>();
-    if (!activeNodeId) return set;
-    set.add(activeNodeId);
-    for (const link of graphData.links) {
-      const sId =
-        typeof link.source === 'object' ? (link.source as GraphNode).id : link.source;
-      const tId =
-        typeof link.target === 'object' ? (link.target as GraphNode).id : link.target;
-      if (sId === activeNodeId) set.add(tId);
-      if (tId === activeNodeId) set.add(sId);
-    }
-    return set;
-  }, [activeNodeId, graphData.links]);
+    if (!activeNodeId) return EMPTY_NODE_SET;
+    return adjacencyMap.get(activeNodeId) ?? new Set([activeNodeId]);
+  }, [activeNodeId, adjacencyMap]);
 
   const measureTextWidth = useCallback((text: string, font: string) => {
     if (!measureCtxRef.current && typeof document !== 'undefined') {
@@ -260,7 +257,7 @@ export const GraphCanvas: React.FC<GraphCanvasProps> = ({
       </div>
 
       {/* 左下：凡例（レジェンド）パネル */}
-      <div className="theme-surface-glass pointer-events-auto fixed bottom-4 left-4 z-10 rounded-2xl border p-3 text-xs backdrop-blur-md">
+      <div className="theme-surface-glass pointer-events-auto fixed bottom-14 left-4 z-10 rounded-2xl border p-3 text-xs backdrop-blur-md lg:bottom-4">
         <div className="theme-text-primary mb-1.5 font-semibold">
           {mode === 'podcaster' ? '👤 人物モードの凡例' : '🎙️ 番組モードの凡例'}
         </div>
@@ -288,7 +285,7 @@ export const GraphCanvas: React.FC<GraphCanvasProps> = ({
       </div>
 
       {/* 右下：ズーム操作ボタン */}
-      <div className="theme-surface-glass pointer-events-auto fixed bottom-4 right-4 z-10 flex flex-col gap-1.5 rounded-xl border p-1.5 backdrop-blur-md">
+      <div className="theme-surface-glass pointer-events-auto fixed bottom-14 right-4 z-10 flex flex-col gap-1.5 rounded-xl border p-1.5 backdrop-blur-md lg:bottom-4">
         <button
           type="button"
           onClick={() => {

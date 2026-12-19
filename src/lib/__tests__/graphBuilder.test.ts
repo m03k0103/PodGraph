@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import {
+  buildAdjacencyMap,
   buildPodcastGraph,
   buildPodcasterGraph,
   getHostedPodcasters,
   resolvePodcasterAvatar,
 } from '../graphBuilder';
-import type { GuestEpisode, Podcast, Podcaster } from '../../types/schema';
+import type { GraphLink, GraphNode, GuestEpisode, Podcast, Podcaster } from '../../types/schema';
 
 const samplePodcasters: Podcaster[] = [
   { id: 'alice', name: 'Alice', avatarUrl: 'https://example.com/alice.png' },
@@ -123,5 +124,38 @@ describe('graphBuilder', () => {
         (l) => l.source === 'guest-only' || l.target === 'guest-only'
       )
     ).toBe(false);
+  });
+
+  it('buildAdjacencyMap supports both string IDs and resolved GraphNode objects', () => {
+    const nodeA: GraphNode = { id: 'a', type: 'podcast', label: 'A', fallbackText: 'A', degree: 1 };
+    const nodeB: GraphNode = { id: 'b', type: 'podcast', label: 'B', fallbackText: 'B', degree: 2 };
+    const links: GraphLink[] = [
+      {
+        id: 'a-b',
+        source: nodeA as unknown as string,
+        target: nodeB as unknown as string,
+        relationType: 'regular',
+        weight: 1,
+        regularPodcastIds: [],
+        sharedHostIds: [],
+        guestEpisodeIds: [],
+      },
+      {
+        id: 'b-c',
+        source: 'b',
+        target: 'c',
+        relationType: 'guest',
+        weight: 1,
+        regularPodcastIds: [],
+        sharedHostIds: [],
+        guestEpisodeIds: ['ep-1'],
+      },
+    ];
+
+    const adj = buildAdjacencyMap(links);
+    expect([...(adj.get('a') ?? [])].sort()).toEqual(['a', 'b']);
+    expect([...(adj.get('b') ?? [])].sort()).toEqual(['a', 'b', 'c']);
+    expect([...(adj.get('c') ?? [])].sort()).toEqual(['b', 'c']);
+    expect(adj.get('isolated')).toBeUndefined();
   });
 });

@@ -305,3 +305,36 @@ export function buildGraph(
     ? buildPodcasterGraph(podcasters, podcasts, episodes)
     : buildPodcastGraph(podcasters, podcasts, episodes);
 }
+
+/**
+ * グラフエッジ一覧から隣接ノードID集合のマップを事前構築する。
+ * 各キーには自身および直接接続する全隣接ノードIDが含まれる（O(1) ルックアップ用）。
+ */
+export function buildAdjacencyMap(links: GraphLink[]): Map<string, Set<string>> {
+  const adjacency = new Map<string, Set<string>>();
+  for (const link of links) {
+    const sId =
+      typeof link.source === 'object'
+        ? (link.source as GraphNode).id
+        : link.source;
+    const tId =
+      typeof link.target === 'object'
+        ? (link.target as GraphNode).id
+        : link.target;
+
+    let sSet = adjacency.get(sId);
+    if (!sSet) {
+      sSet = new Set([sId]);
+      adjacency.set(sId, sSet);
+    }
+    sSet.add(tId);
+
+    let tSet = adjacency.get(tId);
+    if (!tSet) {
+      tSet = new Set([tId]);
+      adjacency.set(tId, tSet);
+    }
+    tSet.add(sId);
+  }
+  return adjacency;
+}

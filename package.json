@@ -5,12 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsx scripts/generate-ogp-index.ts && tsc -b && vite build",
     "preview": "vite preview",
+    "pretest": "tsx scripts/generate-ogp-index.ts",
     "test": "vitest run",
     "test:watch": "vitest",
-    "sync:spotify": "tsx scripts/fetch-spotify.ts",
-    "approve:candidates": "tsx scripts/approve-candidates.ts",
+    "generate:ogp-index": "tsx scripts/generate-ogp-index.ts",
     "crawl": "tsx scripts/crawl.ts"
   },
   "dependencies": {

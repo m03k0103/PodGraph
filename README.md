@@ -11,8 +11,8 @@
   - ポップアップ内の共演者や番組をクリックすると、背後のグラフが該当ノードにスムーズにフォーカス移動。
 - **インクリメンタル検索 & タレコミ連携**:
   - 名前（別名含む）・番組名からのリアルタイム検索と、GitHub Issue テンプレートを利用した共演情報のタレコミ起票に対応。
-- **Spotify Web API 半自動データ取得 CLI**:
-  - 番組のエピソード一覧を自動取得し、登録済みポッドキャスター名（別名含む）の辞書照合＋キーワード抽出でゲスト出演回候補を自動リストアップ。
+- **Spotify API 非依存の共通クロール CLI**:
+  - 公開ソース（iTunes Lookup/Search API・RSS・Pocket Casts・Pody・Spotify oEmbed API）を組み合わせた共通 CLI (`npm run crawl`) で、新規番組の調査・ゲスト出演候補の抽出・逆引き・リンク検証・データ反映を実施。
 
 ## セットアップと起動
 
@@ -30,18 +30,32 @@ npm run test
 npm run build
 ```
 
-## 半自動データ取得スクリプトの使い方
+## データ収集・クロール CLI の使い方
 
-1. `.env.example` を参考に、環境変数 `SPOTIFY_CLIENT_ID` と `SPOTIFY_CLIENT_SECRET` を設定します。
-2. `src/data/podcasters.json` と `src/data/podcasts.json` にポッドキャスター・番組（`spotifyShowId` 含む）を登録します。
-3. 以下のコマンドでエピソード一覧の取得とゲスト候補抽出を実行します：
-   ```bash
-   npm run sync:spotify
-   ```
-4. `src/data/candidates.json` に出力された候補を確認し、`approved: true` の候補を以下のコマンドで `src/data/episodes.json` に反映します：
-   ```bash
-   npm run approve:candidates
-   ```
+Spotify Web API の認証情報なしで動作する共通 CLI（`npm run crawl`）を使用します。詳細手順は `.agents/skills/podgraph-crawl/SKILL.md` を参照してください。
+
+```bash
+# 登録済み人物・番組の ID を検索
+npm run crawl -- find <キーワード>
+
+# 新規番組の podcasts.json 雛形を生成
+npm run crawl -- show-meta <appleId または 番組名>
+
+# RSS からゲスト出演候補を抽出 / 人物の他番組出演を逆引き
+npm run crawl -- scan <podcastId...>
+npm run crawl -- reverse <podcasterId...>
+
+# 候補の確認・承認・却下
+npm run crawl -- review
+npm run crawl -- approve "#0" "#1"
+npm run crawl -- reject "#2"
+
+# Apple / Spotify エピソード URL の解決・oEmbed 照合・反映
+npm run crawl -- links
+npm run crawl -- verify
+npm run crawl -- mark-crawled <podcastId...> --verified
+npm run crawl -- apply
+```
 
 ## セキュリティスキャン (OWASP ZAP DAST)
 

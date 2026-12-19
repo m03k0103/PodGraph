@@ -3,6 +3,7 @@ import podcastersData from '../podcasters.json';
 import podcastsData from '../podcasts.json';
 import episodesData from '../episodes.json';
 import { KNOWN_PLACEHOLDER_HOST_IDS } from '../../lib/adminStats';
+import { getTodayJst } from '../../lib/date';
 import type { GuestEpisode, Podcast, Podcaster } from '../../types/schema';
 
 const podcasters = podcastersData as Podcaster[];
@@ -202,7 +203,7 @@ describe('data quality (crawl regression guards)', () => {
   });
 
   it('publishedAt / lastCrawledAt が YYYY-MM-DD 形式で未来日でない', () => {
-    const today = new Date().toISOString().slice(0, 10);
+    const today = getTodayJst();
     const bad: string[] = [];
     for (const ep of episodes) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(ep.publishedAt) || ep.publishedAt > today) {
