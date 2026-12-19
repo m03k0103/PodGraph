@@ -4728,5 +4728,25 @@
     },
     "spotifyShowId": "1KExdSsjQnatS4TdseGoC0",
     "lastCrawledAt": "2026-11-27"
+  },
+  {
+    "id": "ningen-yo-arigatou",
+    "title": "【R18】青柳兄弟の「人間よ、ありがとう」",
+    "description": "人間に感謝してやまないことでおなじみの青柳貴哉のチャンネルから、2024年4月より弟・青柳考哉とmisoを迎えてリニューアル配信中のポッドキャスト番組。",
+    "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ce/ef/2a/ceef2ac0-19d4-c97f-7aa1-94ba0a2d6416/mza_1399640511286312209.jpg/600x600bb.jpg",
+    "hostIds": [
+      "takaya-aoyagi",
+      "kouya-aoyagi",
+      "miso-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/show/54SusuMgHiiWrpAEcRckyD",
+      "pocketCasts": "https://pocketcasts.com/podcast/r18%E9%9D%92%E6%9F%B3%E5%85%84%E5%BC%9F%E3%81%AE%E4%BA%BA%E9%96%93%E3%82%88%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86/2b67c720-f46f-0138-e827-0acc26574db2",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/r18-%E9%9D%92%E6%9F%B3%E5%85%84%E5%BC%9F%E3%81%AE-%E4%BA%BA%E9%96%93%E3%82%88-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86/id1536473495",
+      "pody": "https://pody.jp/player/hOrTbroR8jHeQEJrzuW9",
+      "x": "https://x.com/aoyagi_bros"
+    },
+    "spotifyShowId": "54SusuMgHiiWrpAEcRckyD",
+    "lastCrawledAt": "2026-12-06"
   }
 ]

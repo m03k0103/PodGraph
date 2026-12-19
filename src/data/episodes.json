@@ -1616,7 +1616,7 @@
     "title": "【番外編 #46】「聞け！これが田川だ！」現代に生きる田川ヤンキーの恐るべき実態　ゲスト：青柳考哉（株式会社BOOK）【COTEN RADIO】",
     "publishedAt": "2021-05-24",
     "guestIds": [
-      "takaya-aoyagi"
+      "kouya-aoyagi"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/1a9aMyIX96trVtPaV5TdCX"
@@ -5977,7 +5977,7 @@
     "title": "【下品注意 番外編＃102】ブルース足りてる？田川が育む「トガリ」という名のヤンキー進化学 ゲスト：青柳考哉（株式会社BOOK）①",
     "publishedAt": "2024-04-07",
     "guestIds": [
-      "takaya-aoyagi"
+      "kouya-aoyagi"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/6YLP9394sEu2DVHtN0QvyD"
@@ -6111,7 +6111,7 @@
     "title": "#233 九州国立博物館・阿修羅展の伝説 vol.1【ゲスト：青柳考哉さん】",
     "publishedAt": "2024-07-08",
     "guestIds": [
-      "takaya-aoyagi"
+      "kouya-aoyagi"
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/1bpWXPbHgKfWzTmDn4qunv"
@@ -16587,6 +16587,178 @@
     ],
     "links": {
       "spotify": "https://open.spotify.com/episode/4gOOb31nBejP7BsNR5wcnn"
+    }
+  },
+  {
+    "id": "ningen-yo-arigatou-20250510",
+    "podcastId": "ningen-yo-arigatou",
+    "title": "#54【告知】6/25にイベントやるのでゲストいっぱい呼んでみた",
+    "publishedAt": "2025-05-10",
+    "guestIds": [
+      "seita-higuchi",
+      "ryunosuke-murokoshi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/6okmlRjzGISYXheoIVB2mr",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/54-%E5%91%8A%E7%9F%A5-6-25%E3%81%AB%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%84%E3%82%8B%E3%81%AE%E3%81%A7%E3%82%B2%E3%82%B9%E3%83%88%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84%E5%91%BC%E3%82%93%E3%81%A7%E3%81%BF%E3%81%9F/id1536473495?i=1000707023468"
+    }
+  },
+  {
+    "id": "gichi-higuchi-199",
+    "podcastId": "gichi-higuchi",
+    "title": "#199 青柳貴哉の開運、ガバチャク先生！",
+    "publishedAt": "2023-11-06",
+    "guestIds": [
+      "takaya-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/2pbqMlvIQ8xMYj9RIX7D5c",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/199-%E9%9D%92%E6%9F%B3%E8%B2%B4%E5%93%89%E3%81%AE%E9%96%8B%E9%81%8B-%E3%82%AC%E3%83%90%E3%83%81%E3%83%A3%E3%82%AF%E5%85%88%E7%94%9F/id1492904431?i=1000633827390"
+    }
+  },
+  {
+    "id": "coten-radio-20240411",
+    "podcastId": "coten-radio",
+    "title": "【番外編＃103】みんながみんな主人公！いいかねPaletteを引き継ぎし男の野望　ゲスト：青柳考哉（株式会社BOOK）②",
+    "publishedAt": "2024-04-11",
+    "guestIds": [
+      "kouya-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/5cWXbbNOkWXmwAejbdMpri",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E7%95%AA%E5%A4%96%E7%B7%A8-103-%E3%81%BF%E3%82%93%E3%81%AA%E3%81%8C%E3%81%BF%E3%82%93%E3%81%AA%E4%B8%BB%E4%BA%BA%E5%85%AC-%E3%81%84%E3%81%84%E3%81%8B%E3%81%ADpalette%E3%82%92%E5%BC%95%E3%81%8D%E7%B6%99%E3%81%8E%E3%81%97%E7%94%B7%E3%81%AE%E9%87%8E%E6%9C%9B-%E3%82%B2%E3%82%B9%E3%83%88-%E9%9D%92%E6%9F%B3%E8%80%83%E5%93%89-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEbook/id1450522865?i=1000652068235"
+    }
+  },
+  {
+    "id": "coten-radio-20240415",
+    "podcastId": "coten-radio",
+    "title": "【番外編＃104】全国で再現不可？いいかねPaletteに学ぶ土地それぞれのユニークな進化　ゲスト：青柳考哉（株式会社BOOK）③",
+    "publishedAt": "2024-04-15",
+    "guestIds": [
+      "kouya-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/2Fdj8ZJmxsA3fIZQuNyfxe",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E7%95%AA%E5%A4%96%E7%B7%A8-104-%E5%85%A8%E5%9B%BD%E3%81%A7%E5%86%8D%E7%8F%BE%E4%B8%8D%E5%8F%AF-%E3%81%84%E3%81%84%E3%81%8B%E3%81%ADpalette%E3%81%AB%E5%AD%A6%E3%81%B6%E5%9C%9F%E5%9C%B0%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C%E3%81%AE%E3%83%A6%E3%83%8B%E3%83%BC%E3%82%AF%E3%81%AA%E9%80%B2%E5%8C%96-%E3%82%B2%E3%82%B9%E3%83%88-%E9%9D%92%E6%9F%B3%E8%80%83%E5%93%89/id1450522865?i=1000652417191"
+    }
+  },
+  {
+    "id": "gichi-higuchi-234",
+    "podcastId": "gichi-higuchi",
+    "title": "#234 九州国立博物館・阿修羅展の伝説 vol.2【ゲスト：青柳考哉さん】",
+    "publishedAt": "2024-07-15",
+    "guestIds": [
+      "kouya-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/24bWzvLaMATh0auUTpAc1O",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/234-%E4%B9%9D%E5%B7%9E%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8-%E9%98%BF%E4%BF%AE%E7%BE%85%E5%B1%95%E3%81%AE%E4%BC%9D%E8%AA%AC-vol-2-%E3%82%B2%E3%82%B9%E3%83%88-%E9%9D%92%E6%9F%B3%E8%80%83%E5%93%89%E3%81%95%E3%82%93/id1492904431?i=1000662272969"
+    }
+  },
+  {
+    "id": "gichi-higuchi-236",
+    "podcastId": "gichi-higuchi",
+    "title": "#236 九州国立博物館・阿修羅展の伝説 vol.4【ゲスト：青柳考哉さん】",
+    "publishedAt": "2024-07-29",
+    "guestIds": [
+      "kouya-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/3SlfDRaImJ0GbHbEDTVnne",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/236-%E4%B9%9D%E5%B7%9E%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8-%E9%98%BF%E4%BF%AE%E7%BE%85%E5%B1%95%E3%81%AE%E4%BC%9D%E8%AA%AC-vol-4-%E3%82%B2%E3%82%B9%E3%83%88-%E9%9D%92%E6%9F%B3%E8%80%83%E5%93%89%E3%81%95%E3%82%93/id1492904431?i=1000663661497"
+    }
+  },
+  {
+    "id": "gichi-higuchi-235",
+    "podcastId": "gichi-higuchi",
+    "title": "#235 九州国立博物館・阿修羅展の伝説 vol.3【ゲスト：青柳考哉さん】",
+    "publishedAt": "2024-07-22",
+    "guestIds": [
+      "kouya-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/6znUWrqn28HkX08cSDRNZi",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/235-%E4%B9%9D%E5%B7%9E%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8-%E9%98%BF%E4%BF%AE%E7%BE%85%E5%B1%95%E3%81%AE%E4%BC%9D%E8%AA%AC-vol-3-%E3%82%B2%E3%82%B9%E3%83%88-%E9%9D%92%E6%9F%B3%E8%80%83%E5%93%89%E3%81%95%E3%82%93/id1492904431?i=1000662962244"
+    }
+  },
+  {
+    "id": "countryman-radio-324",
+    "podcastId": "countryman-radio",
+    "title": "第324話 青柳考哉一人",
+    "publishedAt": "2026-07-08",
+    "guestIds": [
+      "kouya-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/288nd4k8WenQTfQrTRDVGe",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E7%AC%AC324%E8%A9%B1-%E9%9D%92%E6%9F%B3%E8%80%83%E5%93%89%E4%B8%80%E4%BA%BA/id1499088092?i=1000775926088"
+    }
+  },
+  {
+    "id": "kinyobi-no-takibikai-300",
+    "podcastId": "kinyobi-no-takibikai",
+    "title": "#300 コテンラジオ出演で一躍時の人青柳 考哉社長登場！ いいかねPalette（福岡）",
+    "publishedAt": "2024-06-07",
+    "guestIds": [
+      "kouya-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/2YJ1K3H5zfnXcTtEKrmxVo",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/300-%E3%82%B3%E3%83%86%E3%83%B3%E3%83%A9%E3%82%B8%E3%82%AA%E5%87%BA%E6%BC%94%E3%81%A7%E4%B8%80%E8%BA%8D%E6%99%82%E3%81%AE%E4%BA%BA%E9%9D%92%E6%9F%B3-%E8%80%83%E5%93%89%E7%A4%BE%E9%95%B7%E7%99%BB%E5%A0%B4-%E3%81%84%E3%81%84%E3%81%8B%E3%81%ADpalette-%E7%A6%8F%E5%B2%A1/id1573350388?i=1000658152875"
+    }
+  },
+  {
+    "id": "shu-no-hanasu-radio-20230418",
+    "podcastId": "shu-no-hanasu-radio",
+    "title": "青柳考哉さんゲスト回#1～ムーンショットにはビビる？それともワクワクする？",
+    "publishedAt": "2023-04-18",
+    "guestIds": [
+      "kouya-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/0L9y4atYyoEwQhkgzIarFS",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E9%9D%92%E6%9F%B3%E8%80%83%E5%93%89%E3%81%95%E3%82%93%E3%82%B2%E3%82%B9%E3%83%88%E5%9B%9E-1-%E3%83%A0%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%E3%81%AB%E3%81%AF%E3%83%93%E3%83%93%E3%82%8B-%E3%81%9D%E3%82%8C%E3%81%A8%E3%82%82%E3%83%AF%E3%82%AF%E3%83%AF%E3%82%AF%E3%81%99%E3%82%8B/id1546977054?i=1000609415066"
+    }
+  },
+  {
+    "id": "shu-no-hanasu-radio-20230421",
+    "podcastId": "shu-no-hanasu-radio",
+    "title": "青柳考哉さんゲスト回#2～制約から解放される本体は？剥いても中身は空っぽ？",
+    "publishedAt": "2023-04-21",
+    "guestIds": [
+      "kouya-aoyagi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/6k0eOBTPsAxEVqLxlg9POm",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/%E9%9D%92%E6%9F%B3%E8%80%83%E5%93%89%E3%81%95%E3%82%93%E3%82%B2%E3%82%B9%E3%83%88%E5%9B%9E-2-%E5%88%B6%E7%B4%84%E3%81%8B%E3%82%89%E8%A7%A3%E6%94%BE%E3%81%95%E3%82%8C%E3%82%8B%E6%9C%AC%E4%BD%93%E3%81%AF-%E5%89%A5%E3%81%84%E3%81%A6%E3%82%82%E4%B8%AD%E8%BA%AB%E3%81%AF%E7%A9%BA%E3%81%A3%E3%81%BD/id1546977054?i=1000610041373"
+    }
+  },
+  {
+    "id": "ningen-yo-arigatou-20261010",
+    "podcastId": "ningen-yo-arigatou",
+    "title": "#128 ザ・ダイアモンズ全員襲来！／田川は邪馬台国で日本の首都だった説／上位存在が物質化を！？",
+    "publishedAt": "2026-10-10",
+    "guestIds": [
+      "keiko-countryman",
+      "megumi-countryman",
+      "mokuzu-countryman"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/3Y2JTjBs6SykZi39DohcT8",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/128-%E3%82%B6-%E3%83%80%E3%82%A4%E3%82%A2%E3%83%A2%E3%83%B3%E3%82%BA%E5%85%A8%E5%93%A1%E8%A5%B2%E6%9D%A5-%E7%94%B0%E5%B7%9D%E3%81%AF%E9%82%AA%E9%A6%AC%E5%8F%B0%E5%9B%BD%E3%81%A7%E6%97%A5%E6%9C%AC%E3%81%AE%E9%A6%96%E9%83%BD%E3%81%A0%E3%81%A3%E3%81%9F%E8%AA%AC-%E4%B8%8A%E4%BD%8D%E5%AD%98%E5%9C%A8%E3%81%8C%E7%89%A9%E8%B3%AA%E5%8C%96%E3%82%92/id1536473495?i=1000794574768"
+    }
+  },
+  {
+    "id": "ningen-yo-arigatou-20260613",
+    "podcastId": "ningen-yo-arigatou",
+    "title": "#110 ムロさん登場！下半身に響くのは誰のエピソードトーク！？",
+    "publishedAt": "2026-06-13",
+    "guestIds": [
+      "ryunosuke-murokoshi"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/episode/1h3mFqiAnHy6eBjRArHSFQ",
+      "applePodcasts": "https://podcasts.apple.com/jp/podcast/110-%E3%83%A0%E3%83%AD%E3%81%95%E3%82%93%E7%99%BB%E5%A0%B4-%E4%B8%8B%E5%8D%8A%E8%BA%AB%E3%81%AB%E9%9F%BF%E3%81%8F%E3%81%AE%E3%81%AF%E8%AA%B0%E3%81%AE%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E3%83%88%E3%83%BC%E3%82%AF/id1536473495?i=1000772439304"
     }
   }
 ]
