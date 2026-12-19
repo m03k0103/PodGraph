@@ -6,3 +6,4 @@ dist
 .server_port
 .server_pid
 .crawl-cache/
+functions/_ogpIndex.ts

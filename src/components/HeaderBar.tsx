@@ -1,5 +1,5 @@
 import React, { useMemo, useState, useRef, useEffect } from 'react';
-import { Search, Users, Radio, MessageSquarePlus, X, Sun, Moon } from 'lucide-react';
+import { Search, Users, Radio, MessageSquarePlus, X, Sun, Moon, Share2 } from 'lucide-react';
 import type { GraphMode, Podcast, Podcaster, ThemeMode } from '../types/schema';
 import { searchEntities } from '../lib/search';
 
@@ -14,6 +14,7 @@ interface HeaderBarProps {
   podcasts: Podcast[];
   onSelectPodcaster: (id: string) => void;
   onSelectPodcast: (id: string) => void;
+  onCopyShareUrl: () => void;
 }
 
 export const HeaderBar: React.FC<HeaderBarProps> = ({
@@ -27,6 +28,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
   podcasts,
   onSelectPodcaster,
   onSelectPodcast,
+  onCopyShareUrl,
 }) => {
   const [query, setQuery] = useState('');
   const [isOpen, setIsOpen] = useState(false);
@@ -210,6 +212,18 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             </div>
           )}
         </div>
+
+        {/* 現在の表示状態のURLコピー */}
+        <button
+          type="button"
+          onClick={onCopyShareUrl}
+          title="この表示状態のURLをコピー"
+          aria-label="この表示状態のURLをコピー"
+          className="theme-surface-glass flex h-9 shrink-0 items-center gap-1.5 rounded-xl border px-2.5 text-xs font-medium backdrop-blur-md transition hover:bg-[var(--bg-glass-hover)] cursor-pointer"
+        >
+          <Share2 className="theme-text-secondary h-3.5 w-3.5" />
+          <span className="theme-text-secondary hidden lg:inline">URLコピー</span>
+        </button>
 
         {/* Light / Dark テーマ切替トグル */}
         <button

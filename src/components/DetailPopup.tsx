@@ -1,5 +1,5 @@
 import React, { useMemo, useEffect } from 'react';
-import { Link2, Radio, Users, X } from 'lucide-react';
+import { Link2, Radio, Share2, Users, X } from 'lucide-react';
 import type {
   GraphLink,
   GuestEpisode,
@@ -17,9 +17,13 @@ interface DetailPopupProps {
   podcasts: Podcast[];
   episodes: GuestEpisode[];
   links: GraphLink[];
+  podcasterMap?: Map<string, Podcaster>;
+  podcastMap?: Map<string, Podcast>;
+  episodeMap?: Map<string, GuestEpisode>;
   onClose: () => void;
   onSelectPodcaster: (id: string) => void;
   onSelectPodcast: (id: string) => void;
+  onCopyShareUrl?: () => void;
 }
 
 export const DetailPopup: React.FC<DetailPopupProps> = ({
@@ -28,21 +32,26 @@ export const DetailPopup: React.FC<DetailPopupProps> = ({
   podcasts,
   episodes,
   links,
+  podcasterMap: externalPodcasterMap,
+  podcastMap: externalPodcastMap,
+  episodeMap: externalEpisodeMap,
   onClose,
   onSelectPodcaster,
   onSelectPodcast,
+  onCopyShareUrl,
 }) => {
-  const podcasterMap = useMemo(
-    () => new Map(podcasters.map((p) => [p.id, p])),
-    [podcasters]
+  const localPodcasterMap = useMemo(
+    () =>
+      externalPodcasterMap ?? new Map(podcasters.map((p) => [p.id, p])),
+    [externalPodcasterMap, podcasters]
   );
-  const podcastMap = useMemo(
-    () => new Map(podcasts.map((p) => [p.id, p])),
-    [podcasts]
+  const localPodcastMap = useMemo(
+    () => externalPodcastMap ?? new Map(podcasts.map((p) => [p.id, p])),
+    [externalPodcastMap, podcasts]
   );
-  const episodeMap = useMemo(
-    () => new Map(episodes.map((e) => [e.id, e])),
-    [episodes]
+  const localEpisodeMap = useMemo(
+    () => externalEpisodeMap ?? new Map(episodes.map((e) => [e.id, e])),
+    [externalEpisodeMap, episodes]
   );
 
   useEffect(() => {
@@ -59,9 +68,9 @@ export const DetailPopup: React.FC<DetailPopupProps> = ({
   if (!selection) return null;
 
   const selectedPerson =
-    selection.kind === 'podcaster' ? podcasterMap.get(selection.id) : undefined;
+    selection.kind === 'podcaster' ? localPodcasterMap.get(selection.id) : undefined;
   const selectedShow =
-    selection.kind === 'podcast' ? podcastMap.get(selection.id) : undefined;
+    selection.kind === 'podcast' ? localPodcastMap.get(selection.id) : undefined;
   const selectedLink =
     selection.kind === 'link' ? links.find((l) => l.id === selection.linkId) : undefined;
 
@@ -92,14 +101,28 @@ export const DetailPopup: React.FC<DetailPopupProps> = ({
             </>
           )}
         </div>
-        <button
-          type="button"
-          onClick={onClose}
-          className="theme-text-muted rounded-lg p-1.5 transition hover:bg-[var(--bg-glass-hover)] hover:text-[var(--text-primary)] cursor-pointer"
-          aria-label="ポップアップを閉じる"
-        >
-          <X className="h-5 w-5" />
-        </button>
+        <div className="flex items-center gap-1">
+          {onCopyShareUrl && (
+            <button
+              type="button"
+              onClick={onCopyShareUrl}
+              title="この表示状態のURLをコピー"
+              aria-label="この表示状態のURLをコピー"
+              className="theme-text-muted flex items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-medium transition hover:bg-[var(--bg-glass-hover)] hover:text-[var(--text-primary)] cursor-pointer"
+            >
+              <Share2 className="h-3.5 w-3.5" />
+              <span>URLコピー</span>
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={onClose}
+            className="theme-text-muted rounded-lg p-1.5 transition hover:bg-[var(--bg-glass-hover)] hover:text-[var(--text-primary)] cursor-pointer"
+            aria-label="ポップアップを閉じる"
+          >
+            <X className="h-5 w-5" />
+          </button>
+        </div>
       </div>
 
       {/* コンテンツ本体 */}
@@ -109,8 +132,8 @@ export const DetailPopup: React.FC<DetailPopupProps> = ({
             person={selectedPerson}
             podcasts={podcasts}
             episodes={episodes}
-            podcasterMap={podcasterMap}
-            podcastMap={podcastMap}
+            podcasterMap={localPodcasterMap}
+            podcastMap={localPodcastMap}
             onSelectPodcaster={onSelectPodcaster}
             onSelectPodcast={onSelectPodcast}
           />
@@ -120,8 +143,8 @@ export const DetailPopup: React.FC<DetailPopupProps> = ({
           <PodcastDetail
             show={selectedShow}
             episodes={episodes}
-            podcasterMap={podcasterMap}
-            podcastMap={podcastMap}
+            podcasterMap={localPodcasterMap}
+            podcastMap={localPodcastMap}
             onSelectPodcaster={onSelectPodcaster}
             onSelectPodcast={onSelectPodcast}
           />
@@ -131,9 +154,9 @@ export const DetailPopup: React.FC<DetailPopupProps> = ({
           <LinkDetail
             link={selectedLink}
             mode={selection.mode}
-            podcasterMap={podcasterMap}
-            podcastMap={podcastMap}
-            episodeMap={episodeMap}
+            podcasterMap={localPodcasterMap}
+            podcastMap={localPodcastMap}
+            episodeMap={localEpisodeMap}
             onSelectPodcaster={onSelectPodcaster}
             onSelectPodcast={onSelectPodcast}
           />
