@@ -42,3 +42,11 @@
 
 4. **既存番組のクロール記録**
    - 上記 3 点セットのクロールを完了したポッドキャストについてのみ、`podcasts.json` の `lastCrawledAt`（`YYYY-MM-DD` 形式）に最終クロール日を記録すること（未クロール番組は `null`）。
+
+## 5. SpannerCG コードグラフ活用規約
+- **`spannercg_explore` の優先利用**: コード構造・シンボル依存・変更影響範囲を調べる際は、`spannercg.json` の `repoId`（`m03k0103/PodGraph`）を前提に、`projectPath`（`D:\dev\PodGraph`）または `repo`（`m03k0103/PodGraph`）を指定して MCP ツール `spannercg_explore`（英語のシンボル名またはファイル名クエリ）を優先的に利用すること。
+- **差分同期 (`spannercg sync`)**: ファイルの追加・移動・大幅なリファクタリングを行った後は、リポジトリルートで `spannercg sync` を実行してコードグラフを最新化すること。
+- **共有 `spannercg-omni` コンテナの保護と復旧**: WSL2 `Ubuntu` 上の共有コンテナ `spannercg-omni`（`localhost:15000`）は絶対に停止・削除・再作成しないこと。`ECONNREFUSED` が発生した場合は WSL2 のアイドル停止が原因のため、以下の PowerShell コマンドで起動し直すこと：
+  ```powershell
+  Start-Process wsl -ArgumentList "-d Ubuntu -- sleep infinity" -WindowStyle Hidden
+  ```

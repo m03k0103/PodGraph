@@ -7,3 +7,4 @@ dist
 .server_pid
 .crawl-cache/
 functions/_ogpIndex.ts
+.spannercg/
